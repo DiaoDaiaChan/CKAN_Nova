@@ -1,0 +1,161 @@
+{
+  "service": "ckan-nova-meta-incremental",
+  "head_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+  "head_short": "8d796bbe",
+  "head_subject": "NetKAN updated mod - StagedAirbrakes-1.0.3",
+  "updated_at": "2026-12-05T12:23:45.286795+00:00",
+  "recent_patches": [
+    {
+      "from_commit": "9490a94cdd5cd7e647dea31c91bc7e5d5108550c",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/9490a94c_8d796bbe.json",
+      "size_kb": 1.7080078125,
+      "total_upsert": 1,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "7ade75de3b7a123450aa362bf029e670cddb9d59",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/7ade75de_8d796bbe.json",
+      "size_kb": 1.7080078125,
+      "total_upsert": 1,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "6f6e9ad74c6b0c17a1fd376ce2cde37ed2174659",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/6f6e9ad7_8d796bbe.json",
+      "size_kb": 3.4931640625,
+      "total_upsert": 2,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "861cad1fb2bcc887e3878644d370c16ff77a4fa1",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/861cad1f_8d796bbe.json",
+      "size_kb": 3.4931640625,
+      "total_upsert": 2,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "999f64a71cb72b6a62ba98159b5efec2a210af47",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/999f64a7_8d796bbe.json",
+      "size_kb": 5.33203125,
+      "total_upsert": 3,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "d779d6d2a26f4f64b9cfbb7d557a87a1bbd351ab",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/d779d6d2_8d796bbe.json",
+      "size_kb": 6.6240234375,
+      "total_upsert": 4,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "05bfea9053d311870a405a64329ba921d8c4bcac",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/05bfea90_8d796bbe.json",
+      "size_kb": 8.36328125,
+      "total_upsert": 5,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "f45ce162bb7807ef5b75e9bea4761a8904c9c181",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/f45ce162_8d796bbe.json",
+      "size_kb": 10.376953125,
+      "total_upsert": 6,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "c44f7f816ef386bb06ccc3270aa5e668ecfddb4e",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/c44f7f81_8d796bbe.json",
+      "size_kb": 10.376953125,
+      "total_upsert": 6,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "f675bb5732f4a07842252d8719011ddf2c1c5d01",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/f675bb57_8d796bbe.json",
+      "size_kb": 11.9716796875,
+      "total_upsert": 7,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "06d906bce33892f555920cfbaf1a059e77d4921a",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/06d906bc_8d796bbe.json",
+      "size_kb": 13.9208984375,
+      "total_upsert": 8,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "b21d85de047f4433c0a15d74c206ebc901e52dcd",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/b21d85de_8d796bbe.json",
+      "size_kb": 15.505859375,
+      "total_upsert": 9,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "d6445311238d6efd1732f8870058f57a957a31f9",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/d6445311_8d796bbe.json",
+      "size_kb": 17.517578125,
+      "total_upsert": 10,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "fb2fb5c64e6f7d72e4072845524f39e4d500bdbf",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/fb2fb5c6_8d796bbe.json",
+      "size_kb": 19.4462890625,
+      "total_upsert": 11,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "b5eed8e766d5f12f4b60421fb8b43ef75c6b8725",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/b5eed8e7_8d796bbe.json",
+      "size_kb": 21.416015625,
+      "total_upsert": 12,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "adf1c471d0a2ba14847ecdae10bc1fd9015a7374",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/adf1c471_8d796bbe.json",
+      "size_kb": 23.56640625,
+      "total_upsert": 13,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "cbee029506f390cbdfe79d13a5590c7015c63c17",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/cbee0295_8d796bbe.json",
+      "size_kb": 26.0205078125,
+      "total_upsert": 14,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "b0fae35aa527e0af66d87134351f6e2fd28d0161",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/b0fae35a_8d796bbe.json",
+      "size_kb": 27.59375,
+      "total_upsert": 15,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "2113a5c81ba993e6f6a4d3f3299d231080194fe7",
+      "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+      "path": "patches/2113a5c8_8d796bbe.json",
+      "size_kb": 29.6787109375,
+      "total_upsert": 16,
+      "total_deleted": 0
+    }
+  ]
+}

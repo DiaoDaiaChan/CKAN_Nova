@@ -1,0 +1,509 @@
+{
+  "from_commit": "d6445311238d6efd1732f8870058f57a957a31f9",
+  "to_commit": "8d796bbed75fc62b2feb00bca3c6cc7a49abd08e",
+  "generated_at": "2026-12-05T12:23:45.610036+00:00",
+  "total_upsert": 10,
+  "total_deleted": 0,
+  "upsert": {
+    "AlternateOuterPlanetsAOP": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "AlternateOuterPlanetsAOP",
+        "name": "Alternate Outer Planets (AOP)",
+        "abstract": "An new, modernised alternative to OPM.",
+        "author": "RocketRo",
+        "version": "2.1",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4649/Alternate%20Outer%20Planets%20(AOP)",
+          "x_screenshot": "https://spacedock.info/content/RocketRo_181515/Alternate_Outer_Planets_AOP/Alternate_Outer_Planets_AOP-1791554365.png"
+        },
+        "tags": [
+          "config",
+          "planet-pack"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Kopernicus"
+          },
+          {
+            "name": "VertexMitchellNetravaliHeightMap"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "ParallaxContinued"
+          },
+          {
+            "name": "Scatterer"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "SpaceDust"
+          },
+          {
+            "name": "RationalResources"
+          },
+          {
+            "name": "TiltEm-Continued"
+          }
+        ],
+        "install": [
+          {
+            "find": "AOP",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4649/Alternate%20Outer%20Planets%20(AOP)/download/2.1",
+        "download_size": 534786334,
+        "download_hash": {
+          "sha1": "9A891602AB19DAC933E24B626A59038BBB1E12B6",
+          "sha256": "62B9CBDA0FCE7BCE1B2148C463C7F86BF18AC87E12D838D6E6F88C709CA8D058"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 534756682,
+        "release_date": "2026-12-02T23:31:33.120777Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "GoobersRealMoon": [
+      {
+        "spec_version": "v1.8",
+        "identifier": "GoobersRealMoon",
+        "name": "Goober's Real Moon",
+        "abstract": "Replaces Stock Mun terrian and texture for realistic cool Moon terrian and textures",
+        "author": "GooberKerman",
+        "version": "0.1",
+        "ksp_version": "1.12.5",
+        "license": [
+          "restricted",
+          "CC-BY-NC-SA-4.0"
+        ],
+        "resources": {
+          "homepage": "https://github.com/GooberKerman/Goober-s-Real-Moon",
+          "spacedock": "https://spacedock.info/mod/4823/Goober's%20Real%20Moon",
+          "x_screenshot": "https://spacedock.info/content/GooberKerman_195370/Goobers_Real_Moon/Goobers_Real_Moon-1796256753.png"
+        },
+        "tags": [
+          "config",
+          "planet-pack"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Kopernicus"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "ParallaxContinued"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4823/Goober's%20Real%20Moon/download/0.1",
+        "download_size": 671966047,
+        "download_hash": {
+          "sha1": "92C15C879A0F782616E3508D81131AF64747E2BE",
+          "sha256": "9EEB5145D79F6B92DBFC212BE66FEC0095684C82F8CDF08515901E6D4AA8226A"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 894791520,
+        "release_date": "2026-11-14T05:47:09.838966Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KRILL": [
+      {
+        "spec_version": 1,
+        "identifier": "KRILL",
+        "name": "KRILL",
+        "abstract": "A Kerbal Space Program mod that extends the stock action-group system past its 10-group limit transparently.",
+        "author": "Rjoande",
+        "version": "0.3.3",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/231507-1125-krill-kerbal-rebindable-inputs-limitless-groups/",
+          "repository": "https://github.com/Rjoande/KRILL",
+          "bugtracker": "https://github.com/Rjoande/KRILL/issues",
+          "remote-avc": "https://raw.githubusercontent.com/Rjoande/KRILL/main/GameData/KRILL/KRILL.version"
+        },
+        "tags": [
+          "plugin",
+          "control",
+          "convenience"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "ToolbarController"
+          }
+        ],
+        "download": "https://github.com/Rjoande/KRILL/releases/download/v0.3.3/KRILL_v0.3.3.zip.zip",
+        "download_size": 79820,
+        "download_hash": {
+          "sha1": "6D2A571DB3D6E034CC8F1616E2C8F8BE59303088",
+          "sha256": "78E94A87A066F703D2B47B1F938EA70033F152475FAF689E5372DADA92BE63DA"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 171183,
+        "release_date": "2026-12-02T22:11:52Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalScienceOverhaul-JNSQ": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "KerbalScienceOverhaul-JNSQ",
+        "name": "Kerbal Science Overhaul - JNSQ results",
+        "abstract": "AI-assisted science results for JNSQ bodies and biomes, also covering stock and mod experiments, plus generic results for stock planets.",
+        "author": "Rjoande",
+        "version": "1.3.2",
+        "ksp_version_min": "1.12",
+        "ksp_version_max": "1.12",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/230013-1125-kerbal-science-overhaul-refactored-localized-and-ai-assisted-science-content-for-kerbal-space-program/",
+          "repository": "https://github.com/Rjoande/KerbalScienceOverhaul",
+          "bugtracker": "https://github.com/Rjoande/KerbalScienceOverhaul/issues",
+          "metanetkan": "https://raw.githubusercontent.com/Rjoande/KerbalScienceOverhaul/main/ckan/KerbalScienceOverhaul-JNSQ.netkan"
+        },
+        "tags": [
+          "config",
+          "science"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "KerbalScienceOverhaul"
+          },
+          {
+            "name": "JNSQ"
+          }
+        ],
+        "install": [
+          {
+            "find": "KSO_JNSQ",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/Rjoande/KerbalScienceOverhaul/releases/download/v1.3.2/KerbalScienceOverhaul_v1.3.2.zip",
+        "download_size": 4668126,
+        "download_hash": {
+          "sha1": "FCF7676D62DF302D19C1AE51F3BC531FEC2EA6E3",
+          "sha256": "3C26AC577855AA5D973CA41A697B096202E42B252EB69481396214E436D6F7B5"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 9604333,
+        "release_date": "2026-12-02T21:35:48Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "Parsek": [
+      {
+        "spec_version": 1,
+        "identifier": "Parsek",
+        "name": "Parsek",
+        "abstract": "Time-rewind mission recording and logistics. Record missions, return to an earlier time, and watch them play out alongside you while you fly new ones.",
+        "description": "Parsek changes a lot of KSP's internal systems (career, contracts, crew, saves, time warp, vessels). Most other mods are not supported; see the Supported Mods list on GitHub.",
+        "author": "vl3c",
+        "version": "v1.0.4",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/229943-1125-parsek-public-beta-time-rewind-mission-recording-logistics/",
+          "repository": "https://github.com/vl3c/Parsek",
+          "bugtracker": "https://github.com/vl3c/Parsek/issues",
+          "remote-avc": "https://github.com/vl3c/Parsek/releases/latest/download/Parsek.version"
+        },
+        "tags": [
+          "plugin",
+          "convenience"
+        ],
+        "depends": [
+          {
+            "name": "Harmony2"
+          },
+          {
+            "name": "ClickThroughBlocker"
+          },
+          {
+            "name": "ToolbarController"
+          }
+        ],
+        "download": "https://github.com/vl3c/Parsek/releases/download/v1.0.4/Parsek-v1.0.4.zip",
+        "download_size": 4581038,
+        "download_hash": {
+          "sha1": "5593C7A1C8062AC9EDB88EE4894C2680E7B76457",
+          "sha256": "5820E66A661C422244D67A3A8444276901EA51338C19467DF442D3D0D989A41E"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 13055794,
+        "release_date": "2026-12-04T17:25:33Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "RealWindows": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "RealWindows",
+        "name": "Real Windows",
+        "abstract": "Make ALL windows on crewed parts transparent, showing the interior from the outside.",
+        "author": "Sampsa",
+        "version": "1.2.4.0",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/232107-1125-real-windows-transparent-windows-on-all-parts-with-interiors/",
+          "spacedock": "https://spacedock.info/mod/4810/Real%20Windows",
+          "repository": "https://github.com/S4mpsa/ksp-real-windows",
+          "bugtracker": "https://github.com/S4mpsa/ksp-real-windows/issues",
+          "x_screenshot": "https://spacedock.info/content/Sampsa_195034/Real_WindowsClick_and_drag_to_move_Edit_Mod/Real_WindowsClick_and_drag_to_move_Edit_Mod-1794183903.png"
+        },
+        "tags": [
+          "config",
+          "plugin",
+          "graphics"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "download": [
+          "https://github.com/S4mpsa/ksp-real-windows/releases/download/v1.2.4.0/RealWindows_1.2.4.0.zip",
+          "https://spacedock.info/mod/4810/Real%20Windows/download/1.2.4.0"
+        ],
+        "download_size": 359052,
+        "download_hash": {
+          "sha1": "B5F59614B7CF55E90DFCAA51710D9B673125D155",
+          "sha256": "C2DED7C33FE2DA72335B312AECE15C49727EFFCBD924E781E650E99700ED0FE4"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 502139,
+        "release_date": "2026-12-03T21:26:36.531874Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "Seamless": [
+      {
+        "spec_version": "v1.36",
+        "identifier": "Seamless",
+        "name": "ksp seamless",
+        "abstract": "Replaces all loading screens with seamless in-world camera transitions",
+        "author": "S4mpsa",
+        "version": "1.3.0.0-dev",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.13.99",
+        "license": "GPL-3.0",
+        "release_status": "testing",
+        "resources": {
+          "repository": "https://github.com/S4mpsa/ksp-seamless",
+          "bugtracker": "https://github.com/S4mpsa/ksp-seamless/issues"
+        },
+        "tags": [
+          "plugin",
+          "graphics"
+        ],
+        "localizations": [
+          "en-us"
+        ],
+        "depends": [
+          {
+            "name": "Harmony2"
+          }
+        ],
+        "download": "https://github.com/S4mpsa/ksp-seamless/releases/download/v1.3.0.0-dev/Seamless_1.3.0.0-dev.zip",
+        "download_size": 336517,
+        "download_hash": {
+          "sha256": "52E9B914F7400E5346CBC54E289FFF6890D787B87D9086588E165D70BFBC589E"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 2391455,
+        "release_date": "2026-12-03T22:01:52Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "SpaceTuxLibrary": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "SpaceTuxLibrary",
+        "name": "SpaceTux Library",
+        "abstract": "A library of small functions for use by mods",
+        "author": "linuxgurugamer",
+        "version": "0.0.10",
+        "ksp_version_min": "1.8.0",
+        "ksp_version_max": "1.12.99",
+        "license": "GPL-3.0",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/2210/SpaceTux%20Library",
+          "repository": "https://github.com/linuxgurugamer/SpaceTuxLibrary",
+          "bugtracker": "https://github.com/linuxgurugamer/SpaceTuxLibrary/issues",
+          "remote-avc": "https://raw.githubusercontent.com/linuxgurugamer/SpaceTuxLibrary/refs/heads/master/SpaceTuxLibrary.version"
+        },
+        "tags": [
+          "plugin",
+          "library"
+        ],
+        "localizations": [
+          "en-us"
+        ],
+        "provides": [
+          "ButtonManager",
+          "KSPColorPicker",
+          "KSPLog",
+          "KSPPartHighlighter",
+          "SpaceTuxUtility",
+          "VesselModuleSave"
+        ],
+        "install": [
+          {
+            "find": "SpaceTuxLibrary",
+            "install_to": "GameData"
+          }
+        ],
+        "download": [
+          "https://github.com/linuxgurugamer/SpaceTuxLibrary/releases/download/0.0.10/SpaceTuxLibrary-1.12.5-0.0.10.zip",
+          "https://spacedock.info/mod/2210/SpaceTux%20Library/download/0.0.10"
+        ],
+        "download_size": 535907,
+        "download_hash": {
+          "sha1": "E1DEEF26C372503A5D8A0308A5CE3034CD8740F3",
+          "sha256": "54123CFBDF4369C25CF0C658EDF6A2C9D5FF26BE250B77B89D7404DBA4738C65"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 647437,
+        "release_date": "2026-12-03T21:21:16.314554Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "StagedAirbrakes": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "StagedAirbrakes",
+        "name": "StagedAirbrakes",
+        "abstract": "Makes airbrakes... stageable!",
+        "author": "pluhian",
+        "version": "1.0.3",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4436/StagedAirbrakes",
+          "repository": "https://github.com/jjerj/StagedAirbrakes",
+          "bugtracker": "https://github.com/jjerj/StagedAirbrakes/issues",
+          "x_screenshot": "https://spacedock.info/content/pluhian_188736/StagedAirbrakes/StagedAirbrakes-1785107979.png"
+        },
+        "tags": [
+          "config"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "download": [
+          "https://github.com/jjerj/StagedAirbrakes/releases/download/1.0.3/StagedAirbrakes-V1.0.3.zip",
+          "https://spacedock.info/mod/4436/StagedAirbrakes/download/V1.0.3"
+        ],
+        "download_size": 499,
+        "download_hash": {
+          "sha1": "B4F098A7D355F4E948A840448034C6C9F4DDD763",
+          "sha256": "7619A44AB9340A37595A8A1A6A06024812F1C779FBE64EB9FC486C1F393F6DF8"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 181,
+        "release_date": "2026-09-08T15:03:12.944871Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "kOS-MechJeb2": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "kOS-MechJeb2",
+        "name": "kOS.MechJeb2.Addon",
+        "abstract": "This addon provides a direct integration layer between kOS and MechJeb2",
+        "author": "belpyro",
+        "version": "0.0.5",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/229195-112x-kosmechjebaddon-integration-layer-between-kos-and-mechjeb2",
+          "spacedock": "https://spacedock.info/mod/4031/kOS.MechJeb2.Addon",
+          "repository": "https://github.com/belpyro/kOS.MechJeb2.Addon",
+          "bugtracker": "https://github.com/belpyro/kOS.MechJeb2.Addon/issues",
+          "remote-avc": "https://github.com/belpyro/kOS.MechJeb2.Addon/releases/latest/download/kOS.MechJeb2.Addon.version"
+        },
+        "tags": [
+          "plugin"
+        ],
+        "depends": [
+          {
+            "name": "kOS"
+          },
+          {
+            "name": "MechJeb2"
+          }
+        ],
+        "supports": [
+          {
+            "name": "kOS"
+          },
+          {
+            "name": "MechJeb2"
+          }
+        ],
+        "install": [
+          {
+            "find": "kOS.MechJeb2.Addon",
+            "install_to": "GameData",
+            "filter": [
+              "__MACOSX",
+              ".DS_Store"
+            ]
+          }
+        ],
+        "download": [
+          "https://github.com/belpyro/kOS.MechJeb2.Addon/releases/download/v0.0.5/kOS.MechJeb2.Addon-v0.0.5.zip",
+          "https://spacedock.info/mod/4031/kOS.MechJeb2.Addon/download/0.0.5"
+        ],
+        "download_size": 107827,
+        "download_hash": {
+          "sha1": "472010877E6CCB363CDB673780440FFB51670B97",
+          "sha256": "18C485ED9B95A0F89182482E4849DE3190A2F1310177919628A464F930E0FAB3"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 289253,
+        "release_date": "2026-12-03T14:32:04.866791Z",
+        "x_generated_by": "netkan"
+      }
+    ]
+  },
+  "delete": []
+}
