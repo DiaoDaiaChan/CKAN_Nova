@@ -1,0 +1,864 @@
+{
+  "from_commit": "a92692b8dba15ee24fa2b4f3e432cfe08c69b000",
+  "to_commit": "eb6944c3f8db87d1c16e66571f0282802569576f",
+  "generated_at": "2026-12-12T10:14:13.497922+00:00",
+  "total_upsert": 16,
+  "total_deleted": 0,
+  "upsert": {
+    "AntennaHelperNext": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "AntennaHelperNext",
+        "name": "Antenna Helper Next",
+        "abstract": "Complete rework of LiOn-0 original mod Antenna Helper",
+        "author": "wurmi",
+        "version": "1.1.1",
+        "ksp_version_min": "1.12",
+        "ksp_version_max": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/229153-112-antenna-helper-next/",
+          "spacedock": "https://spacedock.info/mod/4029/Antenna%20Helper%20Next",
+          "repository": "https://github.com/Richi0D/AHNext",
+          "bugtracker": "https://github.com/Richi0D/AHNext/issues",
+          "remote-avc": "https://github.com/Richi0D/AHNext/raw/refs/heads/main/GameData/AntennaHelperNext/AntennaHelperNext.version",
+          "x_screenshot": "https://spacedock.info/content/wurmi_178680/Antenna_Helper_Next/Antenna_Helper_Next-1762973764.png"
+        },
+        "tags": [
+          "plugin",
+          "information",
+          "comms"
+        ],
+        "localizations": [
+          "de-de",
+          "en-us",
+          "es-es",
+          "fr-fr",
+          "it-it",
+          "ja",
+          "ru",
+          "zh-cn"
+        ],
+        "depends": [
+          {
+            "name": "ToolbarController"
+          },
+          {
+            "name": "ClickThroughBlocker"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "AntennaHelper"
+          },
+          {
+            "name": "RemoteTech"
+          }
+        ],
+        "download": [
+          "https://github.com/Richi0D/AHNext/releases/download/1.1.1/AntennaHelperNext.zip",
+          "https://spacedock.info/mod/4029/Antenna%20Helper%20Next/download/1.1.1"
+        ],
+        "download_size": 132420,
+        "download_hash": {
+          "sha1": "B99A6CFFBC60B48751C6F8AF75105A64101DC852",
+          "sha256": "712E315971DE2108F86B72A2A64BC922D489BCDFC53AEA94EDE4D948B6F4E657"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 203933,
+        "release_date": "2026-12-11T18:19:41.076486Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "ApproachAutopilot": [
+      {
+        "spec_version": 1,
+        "identifier": "ApproachAutopilot",
+        "name": "Approach Autopilot",
+        "abstract": "Approach controller add-on module for KSP AtmosphereAutopilot",
+        "author": "Rjoande",
+        "version": "1.2.1",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/231869-1125-approach-autopilot-landing-controller-for-atmosphereautopilot/",
+          "repository": "https://github.com/Rjoande/ApproachAutopilot",
+          "bugtracker": "https://github.com/Rjoande/ApproachAutopilot/issues",
+          "manual": "https://github.com/Rjoande/ApproachAutopilot/wiki",
+          "remote-avc": "https://raw.githubusercontent.com/Rjoande/ApproachAutopilot/main/GameData/ApproachAutopilot/ApproachAutopilot.version"
+        },
+        "tags": [
+          "plugin",
+          "control"
+        ],
+        "depends": [
+          {
+            "name": "AtmosphereAutopilot"
+          },
+          {
+            "name": "NavUtilitiesUpdated",
+            "min_version": "0.8.1"
+          }
+        ],
+        "download": "https://github.com/Rjoande/ApproachAutopilot/releases/download/v1.2.1/ApproachAutopilot_v1.2.1.zip",
+        "download_size": 78892,
+        "download_hash": {
+          "sha1": "3EE146B2EEC756102F23C946872AC58B38E3E4FD",
+          "sha256": "37B4B144577A078BBD2E4F97EE98E83051005113370DDF615922E0EFCD26D0CB"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 135370,
+        "release_date": "2026-12-12T00:25:48Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KRAB": [
+      {
+        "spec_version": "v1.2",
+        "identifier": "KRAB",
+        "name": "KRAB-9000",
+        "abstract": "A Kerbal Space Program mod that extends the Breaking Ground KAL-1000 controller with a full node-graph mixer.",
+        "author": "Rjoande",
+        "version": "0.5.6",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/231467-112x-krab-9000-kerbal-routing-axis-blender/",
+          "repository": "https://github.com/Rjoande/KRAB",
+          "bugtracker": "https://github.com/Rjoande/KRAB/issues",
+          "manual": "https://github.com/Rjoande/KRAB/wiki",
+          "remote-avc": "https://raw.githubusercontent.com/Rjoande/KRAB/main/GameData/KRAB/KRAB.version"
+        },
+        "tags": [
+          "plugin",
+          "parts",
+          "control"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it"
+        ],
+        "depends": [
+          {
+            "name": "BreakingGround-DLC"
+          },
+          {
+            "name": "Harmony2"
+          },
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "KRILL"
+          }
+        ],
+        "supports": [
+          {
+            "name": "LoadingTipsPlus"
+          }
+        ],
+        "download": "https://github.com/Rjoande/KRAB/releases/download/v0.5.6/KRAB_v0.5.6.zip",
+        "download_size": 321120,
+        "download_hash": {
+          "sha1": "F7E4D16A65BD70AB8CF95A9E7C9A788416E3B28D",
+          "sha256": "BB4DC256F96BFCFBF2585E7589511D2D170074EE812528987586A67BD69A2078"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 556139,
+        "release_date": "2026-12-12T00:18:15Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalAutoPilot": [
+      {
+        "spec_version": 1,
+        "identifier": "KerbalAutoPilot",
+        "name": "Kerbal AutoPilot",
+        "abstract": "Set a destination and it flies there: launch, transfer, Apollo-style docking, Mun landing and return, with live controls so you can still fly.",
+        "author": "pyrojen",
+        "version": "0.2.0",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "GPL-3.0",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4945/Kerbal%20AutoPilot",
+          "x_screenshot": "https://spacedock.info/content/pyrojen_105018/Kerbal_AutoPilot/Kerbal_AutoPilot-1796772551.png"
+        },
+        "tags": [
+          "plugin"
+        ],
+        "download": "https://spacedock.info/mod/4945/Kerbal%20AutoPilot/download/0.2.0",
+        "download_size": 236771,
+        "download_hash": {
+          "sha1": "71002D2D7BDD0091B3F765E52C42B4E2E88BE0F9",
+          "sha256": "27A7EF651438ECDDD8A1086AB2745E3BF684325D1DF640BD392D9042F1D7F56A"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 279297,
+        "release_date": "2026-12-11T20:40:01.750735Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalJointReinforcementContinued": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "KerbalJointReinforcementContinued",
+        "name": "Kerbal Joint Reinforcement Continued",
+        "abstract": "KJR tightens up the joints between parts and adds some physics-adjusting parameters to make vehicles more stable when loading on the launchpad or coming out of timewarp.",
+        "author": [
+          "ferram4",
+          "Starwaster"
+        ],
+        "version": "v3.9.1.0",
+        "ksp_version_min": "1.12.0",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/index.php?/topic/184019-*",
+          "repository": "https://github.com/KSP-RO/Kerbal-Joint-Reinforcement-Continued",
+          "bugtracker": "https://github.com/KSP-RO/Kerbal-Joint-Reinforcement-Continued/issues",
+          "remote-avc": "https://raw.githubusercontent.com/KSP-RO/Kerbal-Joint-Reinforcement-Continued/master/GameData/KerbalJointReinforcement/KerbalJointReinforcement.version"
+        },
+        "tags": [
+          "plugin",
+          "physics"
+        ],
+        "provides": [
+          "KerbalJointReinforcement"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "KSPCommunityFixes"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "KerbalJointReinforcement"
+          },
+          {
+            "name": "AnimatedAttachment"
+          }
+        ],
+        "install": [
+          {
+            "find": "KerbalJointReinforcement",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/KSP-RO/Kerbal-Joint-Reinforcement-Continued/releases/download/v3.9.1.0/Kerbal-Joint-Reinforcement_v3.9.1.0.zip",
+        "download_size": 24985,
+        "download_hash": {
+          "sha1": "477C32A6C7F9FA458A3D1C616B7A61C5BE70EB3C",
+          "sha256": "D05A2EE61FCE597623B18A7216CB57614B0788394C8B58C0ABA9BF167E142C34"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 53981,
+        "release_date": "2026-12-11T12:08:52Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalOverEngineering": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "KerbalOverEngineering",
+        "name": "KerbalOverengineering (KOE)",
+        "abstract": "Performance Optimization for KSP and Its Mods",
+        "author": "rockmeowstar",
+        "version": "0.17.5",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/232077-1125-kerbaloverengineering-koe-performance-optimization-for-ksp-and-its-mods/",
+          "spacedock": "https://spacedock.info/mod/4787/KerbalOverengineering%20(KOE)",
+          "repository": "https://github.com/rockmeowstar/KSP_koe",
+          "bugtracker": "https://github.com/rockmeowstar/KSP_koe/issues",
+          "x_screenshot": "https://spacedock.info/content/rockmeowstar_143017/KerbalOverengineering_KOE/KerbalOverengineering_KOE-1793816692.png"
+        },
+        "tags": [
+          "plugin"
+        ],
+        "depends": [
+          {
+            "name": "Harmony2"
+          }
+        ],
+        "download": [
+          "https://github.com/rockmeowstar/KSP_koe/releases/download/0.17.5/KerbalOverEngineering-0.17.5.zip",
+          "https://spacedock.info/mod/4787/KerbalOverengineering%20(KOE)/download/0.17.5"
+        ],
+        "download_size": 5075202,
+        "download_hash": {
+          "sha1": "D231375249A56F732E238B2AF1E4F64C1BE9038C",
+          "sha256": "483400C4815CF165ADB8CE063CE8420C6B2A57766B20B78D8A7E616293C09088"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 11907109,
+        "release_date": "2026-12-11T18:35:58.781317Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "Kerbcast": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "Kerbcast",
+        "name": "Kerbcast",
+        "abstract": "A HullcamVDS camera streaming mod, with an emphasis on performance and embedability.",
+        "author": "jonpepler",
+        "version": "1.13.1",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.5",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://github.com/ksp-gonogo/kerbcast",
+          "spacedock": "https://spacedock.info/mod/4366/Kerbcast",
+          "repository": "https://github.com/ksp-gonogo/kerbcast",
+          "bugtracker": "https://github.com/ksp-gonogo/kerbcast/issues",
+          "remote-avc": "https://raw.githubusercontent.com/ksp-gonogo/kerbcast/main/GameData/Kerbcast/Kerbcast.version",
+          "x_screenshot": "https://spacedock.info/content/jpeps_187577/Kerbcast/Kerbcast-1782694336.png"
+        },
+        "tags": [
+          "config",
+          "plugin",
+          "app"
+        ],
+        "depends": [
+          {
+            "name": "HullcamVDSContinued"
+          },
+          {
+            "name": "Harmony2"
+          }
+        ],
+        "download": [
+          "https://github.com/ksp-gonogo/kerbcast/releases/download/v1.13.1/kerbcast-v1.13.1.zip",
+          "https://spacedock.info/mod/4366/Kerbcast/download/1.13.1"
+        ],
+        "download_size": 69132057,
+        "download_hash": {
+          "sha1": "887EBE7AA4FE20667E0D95A59855D3C2F1E7D3C1",
+          "sha256": "B046CEA583D2A46C7731C2E8E362C9E2C9E72455E6D68959BAFEC94D2671B020"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 184759723,
+        "release_date": "2026-12-12T00:28:21.630149Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbcastKos": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "KerbcastKos",
+        "name": "kOS-Kerbcast",
+        "abstract": "A kOS addon for kerbcast. It lets a kerboscript running on a vessel's own CPU enumerate that vessel's kerbcast cameras and control them: set field of view, pan steerable mounts, and target-track a moving point.",
+        "author": "jpeps",
+        "version": "1.13.1",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.5",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://github.com/ksp-gonogo/kerbcast/tree/main/GameData/KerbcastKos",
+          "spacedock": "https://spacedock.info/mod/4419/kOS-Kerbcast",
+          "repository": "https://github.com/ksp-gonogo/kerbcast",
+          "bugtracker": "https://github.com/ksp-gonogo/kerbcast/issues",
+          "remote-avc": "https://raw.githubusercontent.com/ksp-gonogo/kerbcast/main/GameData/KerbcastKos/KerbcastKos.version"
+        },
+        "tags": [
+          "plugin",
+          "control"
+        ],
+        "depends": [
+          {
+            "name": "Kerbcast",
+            "min_version": "1.6.0"
+          },
+          {
+            "name": "kOS",
+            "min_version": "1:1.6.0"
+          }
+        ],
+        "download": [
+          "https://github.com/ksp-gonogo/kerbcast/releases/download/v1.13.1/KerbcastKos-v1.13.1.zip",
+          "https://spacedock.info/mod/4419/kOS-Kerbcast/download/1.13.1"
+        ],
+        "download_size": 24338,
+        "download_hash": {
+          "sha1": "2BC12E5790E300482EE87C3F237801C59863862C",
+          "sha256": "B566383A9E845AA4D601919C4A0024F79A15414B8CE668F62A2E0CB88EEE84D5"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 59045,
+        "release_date": "2026-12-12T00:28:24.217831Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "SCANsat": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "SCANsat",
+        "name": "SCANsat",
+        "abstract": "SCANsat: Real Scanning, Real Science, Warp Speed!",
+        "author": [
+          "DMagic",
+          "JonnyOThan"
+        ],
+        "version": "v22.2",
+        "ksp_version_min": "1.12.3",
+        "ksp_version_max": "1.12.5",
+        "license": "restricted",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/72679-1101-scansat-v204-real-scanning-real-science-at-warp-speed-september-9-2020/",
+          "spacedock": "https://spacedock.info/mod/129/SCANsat",
+          "repository": "https://github.com/KSPModStewards/SCANsat",
+          "bugtracker": "https://github.com/KSPModStewards/SCANsat/issues",
+          "manual": "https://github.com/KSPModStewards/SCANsat/wiki",
+          "remote-avc": "https://github.com/KSPModStewards/SCANsat/releases/latest/download/SCANsat.version"
+        },
+        "tags": [
+          "plugin",
+          "information",
+          "resources"
+        ],
+        "localizations": [
+          "de-de",
+          "en-us",
+          "es-es",
+          "fr-fr",
+          "pt-br",
+          "ru",
+          "zh-cn"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "ContractConfigurator"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "RasterPropMonitor"
+          },
+          {
+            "name": "MechJeb2"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "ContractConfigurator-ScanSatLite"
+          }
+        ],
+        "download": [
+          "https://github.com/KSPModStewards/SCANsat/releases/download/v22.2/SCANsat-22.2.zip",
+          "https://spacedock.info/mod/129/SCANsat/download/v22.2"
+        ],
+        "download_size": 20755318,
+        "download_hash": {
+          "sha1": "E630A4F5250E49A61854D1C7539059809896EF16",
+          "sha256": "F2AD2E57CB10BDAF48F85E9EAE8799242539E7F601092CC1AA9D2199311E3BE9"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 51284476,
+        "release_date": "2026-12-11T23:19:32.888313Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "ShineFix": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "ShineFix",
+        "name": "ShineFix",
+        "abstract": "a simple mod returning gloss and shininess to the stock parts",
+        "author": "rockmeowstar",
+        "version": "2.0.19",
+        "ksp_version": "1.12.5",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/225969-1125-shinefix-adds-proper-reflections-to-kerbal-space-program-1/",
+          "spacedock": "https://spacedock.info/mod/3764/ShineFix",
+          "repository": "https://github.com/rockmeowstar/KSP_ShineFix",
+          "bugtracker": "https://github.com/rockmeowstar/KSP_ShineFix/issues",
+          "license": "https://github.com/rockmeowstar/KSP_ShineFix/blob/main/LICENSE",
+          "x_screenshot": "https://spacedock.info/content/rockmeowstar_143017/ShineFix/ShineFix-1731717511.jpg"
+        },
+        "tags": [
+          "config",
+          "plugin",
+          "graphics"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Harmony2"
+          },
+          {
+            "name": "Deferred"
+          },
+          {
+            "name": "Shabby"
+          }
+        ],
+        "install": [
+          {
+            "find": "000_ShineFixDynamic",
+            "install_to": "GameData"
+          }
+        ],
+        "download": [
+          "https://github.com/rockmeowstar/KSP_ShineFix/releases/download/2.0.19/ShineFix-2.0.19.zip",
+          "https://spacedock.info/mod/3764/ShineFix/download/2.0.19"
+        ],
+        "download_size": 180005719,
+        "download_hash": {
+          "sha1": "97A0328BF652E5E651E657670667299E5C8ED652",
+          "sha256": "9E69F9B4869B0574C7D8703C7188A934190CF2CC325C70AA7B4468BA1EAA792C"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 186916556,
+        "release_date": "2026-12-11T17:42:13.879474Z",
+        "x_generated_by": "netkan"
+      },
+      {
+        "spec_version": "v1.34",
+        "identifier": "ShineFix",
+        "name": "ShineFix",
+        "abstract": "a simple mod returning gloss and shininess to the stock parts",
+        "author": "rockmeowstar",
+        "version": "2.0.20",
+        "ksp_version": "1.12.5",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/225969-1125-shinefix-adds-proper-reflections-to-kerbal-space-program-1/",
+          "spacedock": "https://spacedock.info/mod/3764/ShineFix",
+          "repository": "https://github.com/rockmeowstar/KSP_ShineFix",
+          "bugtracker": "https://github.com/rockmeowstar/KSP_ShineFix/issues",
+          "license": "https://github.com/rockmeowstar/KSP_ShineFix/blob/main/LICENSE",
+          "x_screenshot": "https://spacedock.info/content/rockmeowstar_143017/ShineFix/ShineFix-1731717511.jpg"
+        },
+        "tags": [
+          "config",
+          "plugin",
+          "graphics"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Harmony2"
+          },
+          {
+            "name": "Deferred"
+          },
+          {
+            "name": "Shabby"
+          }
+        ],
+        "install": [
+          {
+            "find": "000_ShineFixDynamic",
+            "install_to": "GameData"
+          }
+        ],
+        "download": [
+          "https://github.com/rockmeowstar/KSP_ShineFix/releases/download/2.0.20/ShineFix-2.0.20.zip",
+          "https://spacedock.info/mod/3764/ShineFix/download/2.0.20"
+        ],
+        "download_size": 180130704,
+        "download_hash": {
+          "sha1": "C9EAEC48CBF8979B3FC4426BBABA7BB435792D04",
+          "sha256": "52CA28FC3B000EFCA0745C8158BF3AE7CA824DFEA8107C5B6150D5B567CDC57C"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 187062362,
+        "release_date": "2026-12-11T23:46:37.159491Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "SituationalAwareness": [
+      {
+        "spec_version": 1,
+        "identifier": "SituationalAwareness",
+        "name": "Situational Awareness",
+        "abstract": "A Kerbal Space Program mod that adds an avionics-style telemetry panel: local time, day/night phase, sun position, atmosphere, and position.",
+        "author": "Rjoande",
+        "version": "0.2.6",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/231631-1125-situational-awareness-avionics-style-telemetry-panel/#comment-4537977",
+          "repository": "https://github.com/Rjoande/SituationalAwareness",
+          "bugtracker": "https://github.com/Rjoande/SituationalAwareness/issues",
+          "remote-avc": "https://raw.githubusercontent.com/Rjoande/SituationalAwareness/main/GameData/SituationalAwareness/SituationalAwareness.version"
+        },
+        "tags": [
+          "plugin",
+          "information"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "ToolbarController"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "EnvironmentalVisualEnhancements"
+          }
+        ],
+        "download": "https://github.com/Rjoande/SituationalAwareness/releases/download/v0.2.6/SituationalAwareness_v0.2.6.zip",
+        "download_size": 141673,
+        "download_hash": {
+          "sha1": "8CF1D8724F825CDAF76F8FD9961F81602ED09AEC",
+          "sha256": "C137DED68F9E57FE044AD0E3CAE04CFF17B232120497934AD4EBE81C547E999D"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 334344,
+        "release_date": "2026-12-12T00:38:53Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "TiltEmContinuedCompatibilityPatchforOuterPlanetseXpansion": [
+      {
+        "spec_version": "v1.26",
+        "identifier": "TiltEmContinuedCompatibilityPatchforOuterPlanetseXpansion",
+        "name": "TiltEm Continued Compatibility Patch for Outer Planets eXpansion",
+        "abstract": "I wanted to play OPX with TiltEm in KSP but there were no TIltEm Configs for it so I made this mod.",
+        "author": "HygieaWokeUp",
+        "version": "1.1.1",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4946/TiltEm%20Continued%20Compatibility%20Patch%20for%20Outer%20Planets%20eXpansion",
+          "x_screenshot": "https://spacedock.info/content/HygieaWokeUp_197241/TiltEm_Continued_Compatibility_Patch_for_Outer_Planets_EXpansion/TiltEm_Continued_Compatibility_Patch_for_Outer_Planets_EXpansion-1796778436.png"
+        },
+        "tags": [
+          "config",
+          "planet-pack"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Kopernicus"
+          },
+          {
+            "name": "TiltEm-Continued"
+          },
+          {
+            "any_of": [
+              {
+                "name": "OPX-JoolPlus"
+              },
+              {
+                "name": "OPX-SarnusPlus"
+              },
+              {
+                "name": "OPX-UrlumPlus"
+              },
+              {
+                "name": "NeidonPlus"
+              }
+            ]
+          }
+        ],
+        "install": [
+          {
+            "find": "OPXTiltEm",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4946/TiltEm%20Continued%20Compatibility%20Patch%20for%20Outer%20Planets%20eXpansion/download/1.1.1",
+        "download_size": 11821,
+        "download_hash": {
+          "sha1": "CFD4A364BB52F345D62F203AF2A46151E973D96D",
+          "sha256": "B3A52B0605F1C50F898665D47E90787D5DC5BF63B1A52B598E44B0E7BF6A44FC"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 28301,
+        "release_date": "2026-12-11T22:15:05.653029Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      },
+      {
+        "spec_version": "v1.26",
+        "identifier": "TiltEmContinuedCompatibilityPatchforOuterPlanetseXpansion",
+        "name": "TiltEm Continued Compatibility Patch for Outer Planets eXpansion",
+        "abstract": "I wanted to play OPX with TiltEm in KSP but there were no TIltEm Configs for it so I made this mod.",
+        "author": "HygieaWokeUp",
+        "version": "1.1.2",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4946/TiltEm%20Continued%20Compatibility%20Patch%20for%20Outer%20Planets%20eXpansion",
+          "x_screenshot": "https://spacedock.info/content/HygieaWokeUp_197241/TiltEm_Continued_Compatibility_Patch_for_Outer_Planets_EXpansion/TiltEm_Continued_Compatibility_Patch_for_Outer_Planets_EXpansion-1796778436.png"
+        },
+        "tags": [
+          "config",
+          "planet-pack"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Kopernicus"
+          },
+          {
+            "name": "TiltEm-Continued"
+          },
+          {
+            "any_of": [
+              {
+                "name": "OPX-JoolPlus"
+              },
+              {
+                "name": "OPX-SarnusPlus"
+              },
+              {
+                "name": "OPX-UrlumPlus"
+              },
+              {
+                "name": "NeidonPlus"
+              }
+            ]
+          }
+        ],
+        "install": [
+          {
+            "find": "OPXTiltEm",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4946/TiltEm%20Continued%20Compatibility%20Patch%20for%20Outer%20Planets%20eXpansion/download/1.1.2",
+        "download_size": 11843,
+        "download_hash": {
+          "sha1": "8AFD3A91346C4CF7FC6DCC4D1B59E5C864D92147",
+          "sha256": "C673CE7574A032BE56DD7EF7043EC77179427A1CAEBF45DD988CE6B902449E56"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 28337,
+        "release_date": "2026-12-12T00:36:47.019789Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "TimeForScience": [
+      {
+        "spec_version": "v1.36",
+        "identifier": "TimeForScience",
+        "name": "Time For Science",
+        "abstract": "Science experiments take real time to complete, proportional to the science they yield",
+        "author": "Rjoande",
+        "version": "v0.3.0",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "release_status": "testing",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/231557-*",
+          "repository": "https://github.com/Rjoande/TimeForScience",
+          "bugtracker": "https://github.com/Rjoande/TimeForScience/issues",
+          "remote-avc": "https://raw.githubusercontent.com/Rjoande/TimeForScience/main/GameData/TimeForScience/TimeForScience.version"
+        },
+        "tags": [
+          "plugin",
+          "science"
+        ],
+        "localizations": [
+          "en-us",
+          "es-es",
+          "it-it",
+          "pt-br",
+          "ru"
+        ],
+        "depends": [
+          {
+            "name": "Harmony2"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "ExperimentsTakeTime"
+          }
+        ],
+        "download": "https://github.com/Rjoande/TimeForScience/releases/download/v0.3.0/TimeForScience_v0.3.0.zip",
+        "download_size": 84513,
+        "download_hash": {
+          "sha256": "7CE11891E330362C30D2D4B6FDF655B937EC23F92F9F4DE713F4C2C3E945F069"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 182793,
+        "release_date": "2026-12-12T00:34:05Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "WingtipVortex": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "WingtipVortex",
+        "name": "Wingtip Vortex Mod",
+        "abstract": "Dynamic, physics-inspired wingtip vortices that respond to aircraft behavior in flight.",
+        "author": "PogKai",
+        "version": "2.3.0",
+        "ksp_version": "1.12.5",
+        "license": "CC-BY-NC-SA-4.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/230208-wip112x-wingtip-vortex-mod-v030/",
+          "spacedock": "https://spacedock.info/mod/4209/Wingtip%20Vortex%20Mod",
+          "repository": "https://github.com/PogKai/ksp-wingtip-vortex",
+          "bugtracker": "https://github.com/PogKai/ksp-wingtip-vortex/issues",
+          "x_screenshot": "https://spacedock.info/content/PogKai_182128/Wingtip_Vortex_Mod/Wingtip_Vortex_Mod-1793206716.jpg"
+        },
+        "tags": [
+          "plugin",
+          "graphics"
+        ],
+        "install": [
+          {
+            "find": "WingtipVortex",
+            "install_to": "GameData",
+            "filter": "Source"
+          }
+        ],
+        "download": [
+          "https://github.com/PogKai/ksp-wingtip-vortex/releases/download/v2.3.0/WingtipVortex_2.3.0.zip",
+          "https://spacedock.info/mod/4209/Wingtip%20Vortex%20Mod/download/2.3.0"
+        ],
+        "download_size": 591483,
+        "download_hash": {
+          "sha1": "0AB046D693241EA76D4AC87B161ABD1D542228EE",
+          "sha256": "5EB234DF22AC06E24592A4AF905282D26C6D06DA884A379EFA0A479C6E2A5A76"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 812366,
+        "release_date": "2026-12-12T01:00:40.716161Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ]
+  },
+  "delete": []
+}
