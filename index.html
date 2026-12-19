@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CKAN 增量元数据服务原型 (CKAN_Nova)</title>
+    <style>
+        :root {
+            --bg: #0f172a; --card: #1e293b; --border: #334155;
+            --text: #f8fafc; --muted: #94a3b8; --accent: #38bdf8;
+            --success: #34d399; --warn: #fbbf24;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", sans-serif;
+            background: var(--bg); color: var(--text); margin: 0; padding: 24px;
+        }
+        .container { max-width: 1000px; margin: 0 auto; }
+        header { margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border); }
+        h1 { margin: 0 0 8px 0; font-size: 24px; color: var(--accent); }
+        .subtitle { color: var(--muted); font-size: 14px; margin: 0; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin-bottom: 24px; }
+        .card { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px; }
+        .card-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; }
+        .card-value { font-size: 18px; font-weight: 600; margin-top: 6px; font-family: monospace; word-break: break-all; }
+        .card-value.highlight { color: var(--success); }
+        table { width: 100%; border-collapse: collapse; margin-top: 12px; background: var(--card); border-radius: 8px; overflow: hidden; border: 1px solid var(--border); }
+        th, td { padding: 12px 14px; text-align: left; border-bottom: 1px solid var(--border); font-size: 13px; }
+        th { background: #182234; color: var(--muted); font-weight: 600; }
+        tr:last-child td { border-bottom: none; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .badge { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 11px; font-weight: 600; background: #0369a1; color: #e0f2fe; }
+        .badge-warn { background: #854d0e; color: #fef08a; }
+        .tester { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 16px; margin-top: 24px; }
+        input, button { padding: 8px 12px; border-radius: 6px; border: 1px solid var(--border); font-size: 14px; }
+        input { background: #0b1120; color: #fff; width: 340px; font-family: monospace; }
+        button { background: #0284c7; color: white; border: none; cursor: pointer; font-weight: 600; }
+        button:hover { background: #0369a1; }
+        #test-res { margin-top: 12px; padding: 12px; background: #090e17; border-radius: 6px; font-family: monospace; font-size: 13px; white-space: pre-wrap; display: none; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>CKAN 增量元数据服务原型 (CKAN_Nova)</h1>
+            <p class="subtitle">针对 KSP-CKAN/CKAN-meta 提供的静态增量同步差量包服务，消除全量拉取卡顿。</p>
+        </header>
+
+        <div class="grid">
+            <div class="card">
+                <div class="card-label">最新同步 HEAD</div>
+                <div class="card-value highlight">75849f76aa...</div>
+            </div>
+            <div class="card">
+                <div class="card-label">最近可用 Patch 数</div>
+                <div class="card-value">19 个差量包</div>
+            </div>
+            <div class="card">
+                <div class="card-label">服务状态 / 更新时间</div>
+                <div class="card-value" style="font-size:14px; font-family:sans-serif;">2026-12-19T09:50:09 UTC</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-label" style="font-size:14px; color:var(--text); font-weight:600;">核心 API 接口</div>
+            <p style="font-size:13px; color:var(--muted); margin: 8px 0 12px 0;">客户端请求流程：先获取 <a href="manifest.json"><code>manifest.json</code></a>，若本地 Commit 与 HEAD 不一致，查询对应的 Patch 文件进行增量合并。</p>
+            <div style="font-family:monospace; font-size:13px; background:#0b1120; padding:12px; border-radius:6px;">
+                • Manifest 索引：<a href="manifest.json">manifest.json</a><br>
+                • 差量包目录：<code>patches/&lt;from_commit&gt;_&lt;to_commit&gt;.json</code>
+            </div>
+        </div>
+
+        <h3 style="margin: 28px 0 12px 0; font-size: 16px;">最近生成的增量补丁包 (Recent Patches)</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>起始 Commit</th>
+                    <th>目标 Commit (HEAD)</th>
+                    <th>变动 Mod 数</th>
+                    <th>删除数</th>
+                    <th>文件体积</th>
+                    <th>下载验证</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><code>9eee0f6f</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+1 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>2.6 KB</td>
+                    <td><a href="patches/9eee0f6f_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>9c969298</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+2 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>4.1 KB</td>
+                    <td><a href="patches/9c969298_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>f4e736d2</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+3 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>5.8 KB</td>
+                    <td><a href="patches/f4e736d2_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>ce13d34d</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+3 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>5.8 KB</td>
+                    <td><a href="patches/ce13d34d_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>7a4a6235</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+4 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>8.4 KB</td>
+                    <td><a href="patches/7a4a6235_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>e103c765</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+5 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>10.0 KB</td>
+                    <td><a href="patches/e103c765_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>9d513cff</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+6 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>11.5 KB</td>
+                    <td><a href="patches/9d513cff_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>4a187596</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+7 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>13.6 KB</td>
+                    <td><a href="patches/4a187596_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>cd952c79</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+8 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>15.0 KB</td>
+                    <td><a href="patches/cd952c79_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>c7555c44</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+9 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>16.9 KB</td>
+                    <td><a href="patches/c7555c44_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>de7e58c9</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+10 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>18.5 KB</td>
+                    <td><a href="patches/de7e58c9_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>9a05731a</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+11 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>20.5 KB</td>
+                    <td><a href="patches/9a05731a_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>5de49775</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+12 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>21.8 KB</td>
+                    <td><a href="patches/5de49775_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>3786c871</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+13 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>23.0 KB</td>
+                    <td><a href="patches/3786c871_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>9b0e45e3</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+14 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>25.3 KB</td>
+                    <td><a href="patches/9b0e45e3_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>f2237952</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+14 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>25.3 KB</td>
+                    <td><a href="patches/f2237952_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>f6cdfe10</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+15 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>27.0 KB</td>
+                    <td><a href="patches/f6cdfe10_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>78ada484</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+16 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>28.7 KB</td>
+                    <td><a href="patches/78ada484_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+                <tr>
+                    <td><code>bd9c45c0</code></td>
+                    <td><code>75849f76</code></td>
+                    <td><span class="badge">+17 mod(s)</span></td>
+                    <td><span class="badge badge-warn">-0</span></td>
+                    <td>30.6 KB</td>
+                    <td><a href="patches/bd9c45c0_75849f76.json" target="_blank">查看 JSON</a></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div class="tester">
+            <div class="card-label" style="font-size:14px; color:var(--text); font-weight:600; margin-bottom:8px;">客户端增量命中模拟器</div>
+            <div style="display:flex; gap:10px; align-items:center;">
+                <input type="text" id="client-sha" placeholder="输入模拟的客户端本地 commit SHA (前8位或全长)..." />
+                <button onclick="testSha()">查询增量方案</button>
+            </div>
+            <div id="test-res"></div>
+        </div>
+    </div>
+
+    <script>
+        const manifest = {"service": "ckan-nova-meta-incremental", "head_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "head_short": "75849f76", "head_subject": "NetKAN added mod - PLANAProxisLaunchersAndAircraft-Beta-1.2.5-V1", "updated_at": "2026-12-19T09:50:09.951286+00:00", "recent_patches": [{"from_commit": "9eee0f6f51a94a8f9a8e8ed77120b1adce475ead", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/9eee0f6f_75849f76.json", "size_kb": 2.5791015625, "total_upsert": 1, "total_deleted": 0}, {"from_commit": "9c9692988ffa61ddc39f7d3e1d4697a005d23f0d", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/9c969298_75849f76.json", "size_kb": 4.12890625, "total_upsert": 2, "total_deleted": 0}, {"from_commit": "f4e736d22657b2cb0170979682ea7b2385c21303", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/f4e736d2_75849f76.json", "size_kb": 5.7568359375, "total_upsert": 3, "total_deleted": 0}, {"from_commit": "ce13d34df159e2ce2cb41ec2c73ba305b8327944", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/ce13d34d_75849f76.json", "size_kb": 5.7568359375, "total_upsert": 3, "total_deleted": 0}, {"from_commit": "7a4a6235f816529ba2ad18ec297b9b262e0d524b", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/7a4a6235_75849f76.json", "size_kb": 8.4033203125, "total_upsert": 4, "total_deleted": 0}, {"from_commit": "e103c765ef52fae5793d23d23c4d959a7f829ff7", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/e103c765_75849f76.json", "size_kb": 10.013671875, "total_upsert": 5, "total_deleted": 0}, {"from_commit": "9d513cff150fd0e85713d2c8a5f349b70fe392f0", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/9d513cff_75849f76.json", "size_kb": 11.521484375, "total_upsert": 6, "total_deleted": 0}, {"from_commit": "4a187596632632a7aa70a4ea28632d2b5c738e30", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/4a187596_75849f76.json", "size_kb": 13.619140625, "total_upsert": 7, "total_deleted": 0}, {"from_commit": "cd952c79e00fc42e10058af7a07ae9d55047cc11", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/cd952c79_75849f76.json", "size_kb": 15.037109375, "total_upsert": 8, "total_deleted": 0}, {"from_commit": "c7555c4421dc3bd3e3db8f689dcc12cc3a736f69", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/c7555c44_75849f76.json", "size_kb": 16.9091796875, "total_upsert": 9, "total_deleted": 0}, {"from_commit": "de7e58c92aaf82fe7df4e5a22c530d3afa42f6a1", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/de7e58c9_75849f76.json", "size_kb": 18.546875, "total_upsert": 10, "total_deleted": 0}, {"from_commit": "9a05731a98d51ad8f39b74c77dcae5662d20b5f6", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/9a05731a_75849f76.json", "size_kb": 20.494140625, "total_upsert": 11, "total_deleted": 0}, {"from_commit": "5de49775ed65df81774830248f54252597afe77e", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/5de49775_75849f76.json", "size_kb": 21.8193359375, "total_upsert": 12, "total_deleted": 0}, {"from_commit": "3786c871ebd7f1252a428ee98d4e096f5ddbd7dd", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/3786c871_75849f76.json", "size_kb": 23.0361328125, "total_upsert": 13, "total_deleted": 0}, {"from_commit": "9b0e45e335339e8ba3f85faf10afe491ce8dc622", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/9b0e45e3_75849f76.json", "size_kb": 25.3330078125, "total_upsert": 14, "total_deleted": 0}, {"from_commit": "f22379520d0c4272f1194ec5976cc6870fde881a", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/f2237952_75849f76.json", "size_kb": 25.3330078125, "total_upsert": 14, "total_deleted": 0}, {"from_commit": "f6cdfe108d48bc5a80e553ffe0372d891ca9aa4e", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/f6cdfe10_75849f76.json", "size_kb": 26.978515625, "total_upsert": 15, "total_deleted": 0}, {"from_commit": "78ada48420dd37b6e45f76f77a539c421b1bcd25", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/78ada484_75849f76.json", "size_kb": 28.6806640625, "total_upsert": 16, "total_deleted": 0}, {"from_commit": "bd9c45c00a9fc0e5f2c6295fee2df29562fa2e70", "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011", "path": "patches/bd9c45c0_75849f76.json", "size_kb": 30.609375, "total_upsert": 17, "total_deleted": 0}]};
+        function testSha() {
+            const input = document.getElementById('client-sha').value.trim().toLowerCase();
+            const res = document.getElementById('test-res');
+            res.style.display = 'block';
+            if (!input) {
+                res.innerHTML = '<span style="color:#f87171">请输入 SHA 哈希</span>';
+                return;
+            }
+            if (manifest.head_commit.toLowerCase().startsWith(input)) {
+                res.innerHTML = '<span style="color:var(--success)">✅ 客户端已是最新 (304 Not Modified) - 无需拉取任何数据，耗时 0ms</span>';
+                return;
+            }
+            const match = manifest.recent_patches.find(p => p.from_commit.toLowerCase().startsWith(input));
+            if (match) {
+                res.innerHTML = '<span style="color:var(--success)">🎯 命中直接差量包！</span>
+' +
+                                '• 需下载：' + match.path + ' (' + match.size_kb.toFixed(1) + ' KB)
+' +
+                                '• 变更数量：+' + match.total_upsert + ' mods, -' + match.total_deleted + ' deleted
+' +
+                                '• 优势：免去下载几十 MB 全量 tar.gz，本地直接字典 Patch 即可完成同步。';
+            } else {
+                res.innerHTML = '<span style="color:var(--warn)">⚠️ 未命中直接差量包 (落后过多或 SHA 无效)</span>
+' +
+                                '• 策略：无缝回退至全量快照拉取，保证数据绝对自愈与一致性。';
+            }
+        }
+    </script>
+</body>
+</html>

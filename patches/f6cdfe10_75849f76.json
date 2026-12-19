@@ -1,0 +1,807 @@
+{
+  "from_commit": "f6cdfe108d48bc5a80e553ffe0372d891ca9aa4e",
+  "to_commit": "75849f76aa8af68eed3a76c810a0bc99f6c1c011",
+  "generated_at": "2026-12-19T09:50:10.478370+00:00",
+  "total_upsert": 15,
+  "total_deleted": 0,
+  "upsert": {
+    "AvalanchePlumes": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "AvalanchePlumes",
+        "name": "Avalanche Plumes",
+        "abstract": "Improving SRB Plume Visuals",
+        "author": [
+          "KochieBR",
+          "Adiri-KSP"
+        ],
+        "version": "v1.0.7",
+        "ksp_version": "1.12.5",
+        "license": "CC-BY-NC-SA",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/231984-112x-avalanche-plumes-a-mod-to-drastically-improve-the-visuals-of-solid-rocket-motors/",
+          "spacedock": "https://spacedock.info/mod/3650/Avalanche%20Plumes",
+          "repository": "https://github.com/Adiri-KSP/Avalanche-Plumes",
+          "bugtracker": "https://github.com/Adiri-KSP/Avalanche-Plumes/issues",
+          "x_screenshot": "https://spacedock.info/content/Kochi_71800/Avalanche_Plumes/Avalanche_Plumes-1773532890.png"
+        },
+        "tags": [
+          "config",
+          "graphics"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Waterfall"
+          },
+          {
+            "name": "SmokeScreen"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "StockWaterfallEffects"
+          },
+          {
+            "name": "RestockWaterfallExpansion"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "SRBWaterfallEffects"
+          },
+          {
+            "name": "RealPlume"
+          }
+        ],
+        "install": [
+          {
+            "find": "Avalanche",
+            "install_to": "GameData",
+            "filter": ".git"
+          }
+        ],
+        "download": [
+          "https://spacedock.info/mod/3650/Avalanche%20Plumes/download/v1.0.7",
+          "https://github.com/Adiri-KSP/Avalanche-Plumes/releases/download/v1.0.7/Avalanche_1.0.7.zip"
+        ],
+        "download_size": 1377620,
+        "download_hash": {
+          "sha1": "54800663C1DDF5938DB17B2968D2F9924E668E23",
+          "sha256": "8C339110F32D255F21C21F886EFCF724B1900F2E05EDD0216E81E051362DE8FB"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 1774888,
+        "release_date": "2026-12-17T06:41:00Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "ELK": [
+      {
+        "spec_version": 1,
+        "identifier": "ELK",
+        "name": "ELK - Extended Logic Keys",
+        "abstract": "A small KSP plugin that assigns configurable keyboard hotkeys to stock functions that don't have any.",
+        "author": "Rjoande",
+        "version": "1.3.1",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/231826-112x-elk-extended-logic-keys/",
+          "repository": "https://github.com/Rjoande/ELK",
+          "bugtracker": "https://github.com/Rjoande/ELK/issues",
+          "remote-avc": "https://raw.githubusercontent.com/Rjoande/ELK/main/GameData/ELK/ELK.version"
+        },
+        "tags": [
+          "plugin",
+          "control",
+          "convenience"
+        ],
+        "depends": [
+          {
+            "name": "ToolbarController"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "AtmosphereAutopilot"
+          },
+          {
+            "name": "MechJeb2"
+          },
+          {
+            "name": "NavUtilitiesUpdated"
+          }
+        ],
+        "download": "https://github.com/Rjoande/ELK/releases/download/v1.3.1/ELK_v1.3.1.zip",
+        "download_size": 93336,
+        "download_hash": {
+          "sha1": "E16CC907B1D1740497EE99C1F8B014567E48FE5A",
+          "sha256": "C10AD3282DC104AE6E2AF8C38AC98EED611EED630F0D5768367A72BE93432D53"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 186276,
+        "release_date": "2026-12-18T09:45:18Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "FerramAerospaceResearchContinued": [
+      {
+        "spec_version": "v1.36",
+        "identifier": "FerramAerospaceResearchContinued",
+        "name": "Ferram Aerospace Research Continued",
+        "abstract": "FAR replaces KSP's stock part-centered aerodynamics model with one based on real-life physics.",
+        "author": [
+          "ferram4",
+          "JonnyOThan"
+        ],
+        "version": "3:0.17.0.9",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "GPL-3.0",
+        "release_status": "testing",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/index.php?/topic/179445-*",
+          "repository": "https://github.com/KSPModStewards/Ferram-Aerospace-Research",
+          "bugtracker": "https://github.com/KSPModStewards/Ferram-Aerospace-Research/issues",
+          "manual": "https://github.com/KSPModStewards/Ferram-Aerospace-Research/wiki",
+          "remote-avc": "https://raw.githubusercontent.com/dkavolis/Ferram-Aerospace-Research/master/GameData/FerramAerospaceResearch/FAR.version"
+        },
+        "tags": [
+          "plugin",
+          "physics"
+        ],
+        "localizations": [
+          "de-de",
+          "en-us",
+          "ru",
+          "zh-cn"
+        ],
+        "provides": [
+          "AerodynamicModel",
+          "FAR"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "ModularFlightIntegrator"
+          },
+          {
+            "name": "TweakScale-Redist"
+          },
+          {
+            "name": "KSPBurst"
+          },
+          {
+            "name": "KSPCommunityFixes",
+            "min_version": "1.36.0"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "AerodynamicModel"
+          }
+        ],
+        "install": [
+          {
+            "file": "GameData/FerramAerospaceResearch",
+            "install_to": "GameData",
+            "filter": [
+              "config.xml",
+              "Scale_Redist.dll"
+            ]
+          },
+          {
+            "file": "Ships",
+            "install_to": "Ships",
+            "comment": "FAR example craft"
+          }
+        ],
+        "download": "https://github.com/KSPModStewards/Ferram-Aerospace-Research/releases/download/v0.17.0.9_testing/FAR_0.17.0.9_testing.zip",
+        "download_size": 2862858,
+        "download_hash": {
+          "sha256": "C976A19B2535C1EE36DD19E2B9ED34AC51B80BEF58D9077CADBCD9F66B55297D"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 4494812,
+        "release_date": "2026-12-18T22:48:43Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "IMAXTUFX": [
+      {
+        "spec_version": 1,
+        "identifier": "IMAXTUFX",
+        "name": "IMAX TUFX",
+        "abstract": "A set of TUFX profiles designed to recreate the effects of IMAX 70mm film.",
+        "author": "blazepilot99",
+        "version": "1.3",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4556/IMAX%20TUFX",
+          "x_screenshot": "https://spacedock.info/content/blazepilot99_188177/IMAX_TUFX/IMAX_TUFX-1797402075.png"
+        },
+        "tags": [
+          "config",
+          "graphics"
+        ],
+        "depends": [
+          {
+            "name": "TUFX"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4556/IMAX%20TUFX/download/1.3",
+        "download_size": 9786,
+        "download_hash": {
+          "sha1": "46738D34F4AD4271FDEB393434EC66111A510B60",
+          "sha256": "0443437CE3C1B19C1D267AFA6F373BB87B817A79CB9C4860EBE241D8EC358003"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 19058,
+        "release_date": "2026-12-15T03:18:17.089586Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbNavigator": [
+      {
+        "spec_version": 1,
+        "identifier": "KerbNavigator",
+        "name": "Kerb Navigator",
+        "abstract": "Spacecraft finder, delta-v route planner, launch windows, maneuver autopilots and body atlas for KSP 1.12.5",
+        "author": "SergiuszPi",
+        "version": "0.8.6",
+        "ksp_version": "1.12.5",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://sergiuszpi.github.io/KerbNavigator/",
+          "repository": "https://github.com/SergiuszPi/KerbNavigator",
+          "bugtracker": "https://github.com/SergiuszPi/KerbNavigator/issues",
+          "remote-avc": "https://raw.githubusercontent.com/SergiuszPi/KerbNavigator/master/KerbNavigator.version"
+        },
+        "tags": [
+          "plugin",
+          "control",
+          "information"
+        ],
+        "depends": [
+          {
+            "name": "Harmony2"
+          }
+        ],
+        "download": "https://github.com/SergiuszPi/KerbNavigator/releases/download/v0.8.6/KerbNavigator-0.8.6.zip",
+        "download_size": 1084463,
+        "download_hash": {
+          "sha1": "867A44E44DCFD155CE762DDE9BC4A637A51541DD",
+          "sha256": "C98B08E361702DA875D6ADD3942D1D4AD385499BCD0BCBE328211BA6EC3386BD"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 3618986,
+        "release_date": "2026-12-18T16:13:02Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalAdvancedDefenseReborn": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "KerbalAdvancedDefenseReborn",
+        "name": "Kerbal Advanced Defense Reborn",
+        "abstract": "A collection of realistic weapons for BDArmory Plus.",
+        "author": "Iftn",
+        "version": "V0.7.0",
+        "ksp_version_min": "1.12.5",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/231093-112x-kerbal-advanced-defense-reborn-kadr-realistic-missile-pack/",
+          "spacedock": "https://spacedock.info/mod/4522/Kerbal%20Advanced%20Defense%20Reborn",
+          "repository": "https://github.com/Iftn1/Kerbal-Advanced-Defense-Reborn",
+          "bugtracker": "https://github.com/Iftn1/Kerbal-Advanced-Defense-Reborn/issues",
+          "remote-avc": "https://raw.githubusercontent.com/Iftn1/Kerbal-Advanced-Defense-Reborn/master/KerbalAdvancedDefenseReborn/KerbalAdvancedDefenseReborn.version",
+          "x_screenshot": "https://spacedock.info/content/Iftn_182167/Kerbal_Advanced_Defense_Reborn/Kerbal_Advanced_Defense_Reborn-1788202574.png"
+        },
+        "tags": [
+          "parts",
+          "combat"
+        ],
+        "localizations": [
+          "en-us",
+          "zh-cn"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "BDArmoryForRunwayProject"
+          }
+        ],
+        "download": [
+          "https://github.com/Iftn1/Kerbal-Advanced-Defense-Reborn/releases/download/V0.7.0/KerbalAdvancedDefenseReborn.zip",
+          "https://spacedock.info/mod/4522/Kerbal%20Advanced%20Defense%20Reborn/download/V0.7.0"
+        ],
+        "download_size": 66473609,
+        "download_hash": {
+          "sha1": "C249145DE39E3BA466D2390A2D74042C20728D79",
+          "sha256": "B40F4E4DE73427C5118B1AB897A8941375E89AB30EE0DA9BBEF8349459023C90"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 173897369,
+        "release_date": "2026-12-18T20:01:44.463803Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "Lonapse": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "Lonapse",
+        "name": "Lonapse",
+        "abstract": "Radio chatter mod for Kerbal Space Program that reacts dynamically to your flight and EVA.",
+        "author": "D3rpyy",
+        "version": "1.1.0",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": [
+          "MIT",
+          "CC-BY-4.0",
+          "GPL-3.0"
+        ],
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/232071-lonapse-dynamic-radio-chatter-for-crew-and-probes/",
+          "spacedock": "https://spacedock.info/mod/4786/Lonapse",
+          "repository": "https://github.com/D3rpyy/KSP-Lonapse",
+          "bugtracker": "https://github.com/D3rpyy/KSP-Lonapse/issues",
+          "remote-avc": "https://raw.githubusercontent.com/D3rpyy/KSP-Lonapse/main/GameData/Lonapse/Lonapse.version",
+          "x_screenshot": "https://spacedock.info/content/D3rpyy_194488/Lonapse/Lonapse-1793741799.png"
+        },
+        "tags": [
+          "plugin",
+          "sound",
+          "crewed"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "Chatterer"
+          }
+        ],
+        "download": [
+          "https://github.com/D3rpyy/KSP-Lonapse/releases/download/v1.1.0/Lonapse-1.1.0.zip",
+          "https://spacedock.info/mod/4786/Lonapse/download/1.1.0"
+        ],
+        "download_size": 83196654,
+        "download_hash": {
+          "sha1": "67EC3B313DA65F7872FFE0BCEB14F4D687E0A624",
+          "sha256": "60AA9C71B4EF62814C6758F8AB33C2668F62D73C6C28F9628908BC663F8CFC49"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 130357462,
+        "release_date": "2026-12-18T14:47:40.775645Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "ModuleManager": [
+      {
+        "spec_version": "v1.16",
+        "identifier": "ModuleManager",
+        "name": "Module Manager",
+        "abstract": "Modify KSP configs without conflict",
+        "author": [
+          "ialdabaoth",
+          "Sarbian",
+          "Blowfish"
+        ],
+        "version": "4.4.0",
+        "ksp_version_min": "1.8",
+        "ksp_version_max": "1.12",
+        "license": "CC-BY-SA",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/index.php?/topic/50533-*",
+          "repository": "https://github.com/sarbian/ModuleManager",
+          "bugtracker": "https://github.com/sarbian/ModuleManager/issues",
+          "manual": "https://github.com/sarbian/ModuleManager/wiki/Module-Manager-Syntax"
+        },
+        "tags": [
+          "plugin",
+          "library"
+        ],
+        "install": [
+          {
+            "find_regexp": "ModuleManager.*\\.dll$",
+            "find_matches_files": true,
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/sarbian/ModuleManager/releases/download/v4.4.0/ModuleManager-4.4.0.zip",
+        "download_size": 74387,
+        "download_hash": {
+          "sha1": "29AFAB0067A6B87B45385B2689F0B97D5770D1B4",
+          "sha256": "0BB9442CB2ED7D8FC55F2895503051971DDB3931F7D7367C1C837A0984762AB2"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 163840,
+        "release_date": "2026-12-18T22:48:16Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "NarakaProceduralAvionics": [
+      {
+        "spec_version": 1,
+        "identifier": "NarakaProceduralAvionics",
+        "name": "Naraka Procedural Avionics (deprecated)",
+        "abstract": "Standalone procedural avionics for Procedural Parts with optional Realism Overhaul, RealFuels, Kerbalism and MechJeb integration. Does not require RP-1.",
+        "author": "morb1t",
+        "version": "1.1.0",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4561/Naraka%20Procedural%20Avionics%20(deprecated)",
+          "x_screenshot": "https://spacedock.info/content/morb1t_191364/Naraka_Procedural_Avionics/Naraka_Procedural_Avionics-1789502788.png"
+        },
+        "tags": [
+          "parts",
+          "science"
+        ],
+        "localizations": [
+          "en-us"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "ProceduralParts"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4561/Naraka%20Procedural%20Avionics%20(deprecated)/download/1.1.0",
+        "download_size": 12697,
+        "download_hash": {
+          "sha1": "E81B8BB4848BB4523BA697CE5C942DDC789D523E",
+          "sha256": "FBDA7022E8B9D66F7C6834D55D76EC5F9E4E47B4D5692717512628311242AFEB"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 29882,
+        "release_date": "2026-09-15T08:43:44.836757Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "PLANAProxisLaunchersAndAircraft": [
+      {
+        "spec_version": "v1.36",
+        "identifier": "PLANAProxisLaunchersAndAircraft",
+        "name": "PLANA",
+        "abstract": "A KSP mod adding various spacecraft and launch vehicles",
+        "author": "Proxima-Ch2426",
+        "version": "Beta-1.2.5-V1",
+        "license": "MIT",
+        "release_status": "testing",
+        "resources": {
+          "homepage": "https://proxima-ch2426.github.io/",
+          "repository": "https://github.com/Proxima-Ch2426/PLANA",
+          "bugtracker": "https://github.com/Proxima-Ch2426/PLANA/issues",
+          "manual": "https://github.com/Proxima-Ch2426/PLANA/wiki"
+        },
+        "tags": [
+          "crewed",
+          "parts",
+          "flags"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "B9PartSwitch"
+          },
+          {
+            "name": "DeployableEngines"
+          },
+          {
+            "name": "KSPWheel"
+          },
+          {
+            "name": "DepthMask"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "Waterfall"
+          },
+          {
+            "name": "Resurfaced"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "CryoTanks"
+          },
+          {
+            "name": "CommunityTechTree"
+          },
+          {
+            "name": "Deferred"
+          },
+          {
+            "name": "FerramAerospaceResearchContinued"
+          },
+          {
+            "name": "ASETProps"
+          },
+          {
+            "name": "VABOrganizer"
+          }
+        ],
+        "install": [
+          {
+            "find": "PROXI_Launchers",
+            "install_to": "GameData"
+          },
+          {
+            "find": "PROXI_Flags",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/Proxima-Ch2426/PLANA/releases/download/Beta-1.2.5-V1/PLANA.zip",
+        "download_size": 160426924,
+        "download_hash": {
+          "sha256": "DE33FF55ADFE547B96C8FDD09359B7AEC9FD45417A342D50CE25C0DBF1FD3EAD"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 1346078858,
+        "release_date": "2026-12-19T07:07:17Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "ProrpSystem": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "ProrpSystem",
+        "name": "Prorp system",
+        "abstract": "I made kerbin a moon cuz... I can",
+        "author": "Univvurs1",
+        "version": "1:0.5",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/3879/Prorp%20system",
+          "x_screenshot": "https://spacedock.info/content/Univvurs1_141361/Prorp_system/Prorp_system-1797633401.png"
+        },
+        "tags": [
+          "config",
+          "planet-pack"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Kopernicus"
+          },
+          {
+            "name": "VertexHeightOblateAdvanced"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "Scatterer"
+          },
+          {
+            "name": "EnvironmentalVisualEnhancements"
+          }
+        ],
+        "install": [
+          {
+            "find": "Porp",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://spacedock.info/mod/3879/Prorp%20system/download/0.5",
+        "download_size": 79998680,
+        "download_hash": {
+          "sha1": "232DE96ACEAF87DC1C48DDEF275F3F8407747D26",
+          "sha256": "32C7D450B5293F0BC918364736B348F1A3A450112DE26ABE91108479952CAB3A"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 203529369,
+        "release_date": "2026-12-18T22:36:08.61175Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "SOCKRealAero": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "SOCKRealAero",
+        "name": "SOCK RealAero",
+        "abstract": "Gives realistic aerodynamics to the SOCK mod with stock physics",
+        "author": "Moka20090",
+        "version": "1.3",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4606/SOCK%20RealAero",
+          "x_screenshot": "https://spacedock.info/content/Moka20090_191879/SOCK_RealAero/SOCK_RealAero-1795051831.png"
+        },
+        "tags": [
+          "config"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "ShuttleOrbiterConstructionKit"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "FerramAerospaceResearch"
+          },
+          {
+            "name": "FerramAerospaceResearchContinued"
+          }
+        ],
+        "install": [
+          {
+            "find": "SOCK_RealAero",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4606/SOCK%20RealAero/download/1.3",
+        "download_size": 210291,
+        "download_hash": {
+          "sha1": "3BC2F9A1F4A4BD9C043E05420CCCC26C4BE179A4",
+          "sha256": "88DA996BBA604252D35703D52E23D411BAEEF8055631D5A23C3B24604659168E"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 647870,
+        "release_date": "2026-11-19T02:22:10.555691Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "StellarEffects": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "StellarEffects",
+        "name": "StellarEffects",
+        "abstract": "A volumetric effects mod for anything in space, planets, stars, black holes, etc. Inspired by KSPVE, except done from scratch without bloat.",
+        "author": "KerbalMissile",
+        "version": "v1.5.0",
+        "ksp_version": "1.12.5",
+        "license": "restricted",
+        "resources": {
+          "homepage": "https://github.com/KerbalMissile/StellarEffects",
+          "spacedock": "https://spacedock.info/mod/4817/StellarEffects",
+          "repository": "https://github.com/KerbalMissile/StellarEffects",
+          "bugtracker": "https://github.com/KerbalMissile/StellarEffects/issues",
+          "x_screenshot": "https://spacedock.info/content/KerbalMissile_138114/StellarEffects/StellarEffects-1794449932.png"
+        },
+        "tags": [
+          "plugin",
+          "graphics"
+        ],
+        "download": [
+          "https://spacedock.info/mod/4817/StellarEffects/download/v1.5.0",
+          "https://github.com/KerbalMissile/StellarEffects/releases/download/v1.5.0/StellarEffects-v1.5.0.zip"
+        ],
+        "download_size": 107943,
+        "download_hash": {
+          "sha1": "BFF432C85A77D4695B84862E692DF5E48856CF92",
+          "sha256": "3E20EF9C76BE6FEB11C5E385AA045372284382860806CC5E450F1B8EA7905073"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 200092,
+        "release_date": "2026-12-18T20:46:48Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "VolumetricSmoke": [
+      {
+        "spec_version": 1,
+        "identifier": "VolumetricSmoke",
+        "name": "Volumetric Smoke",
+        "abstract": "Volumetric Smoke trails and vapor venting effects for rockets!",
+        "author": "11ggDev",
+        "version": "0.2.0",
+        "ksp_version": "1.12.5",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/232357-volumetric-smoke-bug-report-and-suggestions/#comment-4552593",
+          "spacedock": "https://spacedock.info/mod/4777/Volumetric%20Smoke",
+          "x_screenshot": "https://spacedock.info/content/11ggDev_194169/Volumetric_Smoke/Volumetric_Smoke-1797214663.png"
+        },
+        "tags": [
+          "config",
+          "plugin",
+          "graphics"
+        ],
+        "download": "https://spacedock.info/mod/4777/Volumetric%20Smoke/download/0.2.0",
+        "download_size": 145230,
+        "download_hash": {
+          "sha1": "358025B79E49650EAD3DAF930670FAE5F56F4381",
+          "sha256": "3E3A1D7CE6F28920536B689F6DDC69C24F658946DA603B2C3A5B105CF371A65E"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 196250,
+        "release_date": "2026-12-14T02:16:06.522373Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "WenchangSatelliteLaunchCenterContinued": [
+      {
+        "spec_version": "v1.10",
+        "identifier": "WenchangSatelliteLaunchCenterContinued",
+        "name": "Wenchang Satellite Launch Center Continued",
+        "abstract": "Wenchang_Satellite_Launch_Center",
+        "author": [
+          "IcecoveryStudio",
+          "ladeng",
+          "LJT0908"
+        ],
+        "version": "1.2.0",
+        "ksp_version": "1.12.5",
+        "license": "CC-BY-SA-4.0",
+        "resources": {
+          "homepage": "https://github.com/ljt98/Wenchang_Satellite_Launch_Center",
+          "spacedock": "https://spacedock.info/mod/4827/Wenchang%20Satellite%20Launch%20Center%20Continued",
+          "x_screenshot": "https://spacedock.info/content/LJT0908_191363/Wenchang_Satellite_Launch_Center/Wenchang_Satellite_Launch_Center-1795003164.jpg"
+        },
+        "tags": [
+          "buildings",
+          "config",
+          "plugin"
+        ],
+        "depends": [
+          {
+            "name": "KerbalKonstructs"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "WenchangSatelliteLaunchCenter"
+          }
+        ],
+        "install": [
+          {
+            "find": "Kerwis",
+            "install_to": "GameData"
+          },
+          {
+            "find": "WenchangFix",
+            "install_to": "GameData",
+            "filter_regexp": "\\.cs$"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4827/Wenchang%20Satellite%20Launch%20Center%20Continued/download/1.2.0",
+        "download_size": 80372218,
+        "download_hash": {
+          "sha1": "FE2BC05F3A674992076004D02BBC2921BBD4CF2F",
+          "sha256": "794A63AE54DFE1D76ABCB1946C11C52B0FEC718652E0E1635EDFF0A65C6529C9"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 157187869,
+        "release_date": "2026-12-15T03:38:33.647254Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ]
+  },
+  "delete": []
+}
