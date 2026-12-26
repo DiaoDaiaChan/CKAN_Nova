@@ -1,0 +1,1078 @@
+{
+  "from_commit": "4b3a099e2a5283c2d47f8d2ec309ed25bba35eb8",
+  "to_commit": "46d59cb7290ece877b8e579ef863c4d425c103af",
+  "generated_at": "2026-12-26T20:37:29.834212+00:00",
+  "total_upsert": 18,
+  "total_deleted": 0,
+  "upsert": {
+    "BDBExtensionRL10E1": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "BDBExtensionRL10E1",
+        "name": "BDB Extension: RL-10E-1",
+        "abstract": "An extension to Bluedog Design Bureau that adds a model for the RL-10E-1",
+        "author": "BobKermanIndustries",
+        "version": "1.1",
+        "ksp_version": "1.12.5",
+        "license": "CC-BY-NC-SA",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4484/BDB%20Extension:%20RL-10E-1",
+          "repository": "https://github.com/BobKermanIndustries/BDB-Extension-RL-10E-1",
+          "bugtracker": "https://github.com/BobKermanIndustries/BDB-Extension-RL-10E-1/issues",
+          "x_screenshot": "https://spacedock.info/content/BobKermanIndustries_84174/BDB_Extension_RL-10E-1/BDB_Extension_RL-10E-1-1786667609.png"
+        },
+        "tags": [
+          "graphics",
+          "parts"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "BluedogDB"
+          },
+          {
+            "name": "B9PartSwitch"
+          },
+          {
+            "name": "Waterfall"
+          }
+        ],
+        "install": [
+          {
+            "find": "BDBRL10-E-1",
+            "install_to": "GameData",
+            "filter": ".git"
+          }
+        ],
+        "download": [
+          "https://github.com/BobKermanIndustries/BDB-Extension-RL-10E-1/releases/download/v1.1/BDBRL10E1V1_1.zip",
+          "https://spacedock.info/mod/4484/BDB%20Extension:%20RL-10E-1/download/v1.1"
+        ],
+        "download_size": 2947089,
+        "download_hash": {
+          "sha1": "E2AE11507EBDBE1C7684C864FC6A0A503D6342D8",
+          "sha256": "8ECDE79B3F221ABC89C02354F8C0EAFAC82B67085B3105A95C74BEFFF5A0925F"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 17087251,
+        "release_date": "2026-12-26T16:20:07.31306Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "BigBlue": [
+      {
+        "spec_version": "v1.36",
+        "identifier": "BigBlue",
+        "name": "Big Blue Refilled",
+        "abstract": "The True Continuation of Big Blue by yours truly.",
+        "author": "Quest-in",
+        "version": "v.1.2.0a",
+        "license": "restricted",
+        "release_status": "testing",
+        "resources": {
+          "repository": "https://github.com/Quest-in/Big-Blue-Refilled",
+          "bugtracker": "https://github.com/Quest-in/Big-Blue-Refilled/issues"
+        },
+        "tags": [
+          "graphics",
+          "parts",
+          "plugin"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "KSPCommunityFixes"
+          },
+          {
+            "name": "KSPCommunityPartModules"
+          },
+          {
+            "name": "B9PartSwitch"
+          },
+          {
+            "name": "Waterfall"
+          },
+          {
+            "name": "SimpleAdjustableFairings"
+          },
+          {
+            "name": "CommunityResourcePack"
+          },
+          {
+            "name": "Resurfaced"
+          },
+          {
+            "name": "AnimatedDecouplers"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "Trajectories"
+          },
+          {
+            "name": "MechJeb2"
+          },
+          {
+            "name": "KerbalJointReinforcement"
+          },
+          {
+            "name": "StarshipExpansionProject"
+          },
+          {
+            "name": "GravityIssue"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "StarshipExpansionProject"
+          },
+          {
+            "name": "MiddleKingdomAerospace"
+          }
+        ],
+        "supports": [
+          {
+            "name": "RealismOverhaul"
+          },
+          {
+            "name": "RealSolarSystem"
+          }
+        ],
+        "install": [
+          {
+            "find_regexp": "BigBlueRefilled",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/Quest-in/Big-Blue-Refilled/releases/download/v.1.2.0a/Big-Blue-Refilled-v.1.2.0a.zip",
+        "download_size": 799683704,
+        "download_hash": {
+          "sha256": "7CFC1BB0D538BD12EF5C4A35C94B537F8FA1B58503E6F28D15D2CE7E77BA48B8"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 2398998596,
+        "release_date": "2026-12-24T23:26:40Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "GalacticDisk": [
+      {
+        "spec_version": 1,
+        "identifier": "GalacticDisk",
+        "name": "GalacticDisk",
+        "abstract": "A mod that adds galactic disks configured by modders and even you!",
+        "author": "Chitak985",
+        "version": "3.0.0",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://discord.gg/qgdEU2X6Xj",
+          "spacedock": "https://spacedock.info/mod/4384/GalacticDisk",
+          "repository": "https://github.com/Chitak985/GalacticDisk",
+          "bugtracker": "https://github.com/Chitak985/GalacticDisk/issues",
+          "x_screenshot": "https://spacedock.info/content/Chitak985_178811/GalacticDisk/GalacticDisk-1798227396.png"
+        },
+        "tags": [
+          "plugin",
+          "graphics"
+        ],
+        "depends": [
+          {
+            "name": "ScaledDecorator"
+          },
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4384/GalacticDisk/download/3.0.0",
+        "download_size": 1059205200,
+        "download_hash": {
+          "sha1": "12A0474656D7163F00172BF3C87351F0B2E130FF",
+          "sha256": "D3344EB2CB512171BE598DBB5CFB28A6DC89995378154998B7BDAC615E3CF271"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 1076263950,
+        "release_date": "2026-12-25T18:57:29.279724Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalScienceOverhaul-CrowdSourcedScience": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "KerbalScienceOverhaul-CrowdSourcedScience",
+        "name": "Kerbal Science Overhaul - Localized CrowdSourced Science",
+        "abstract": "Localized and revised version of CrowdSourced Science, with extra results for JNSQ biomes. Replaces the original CrowdSourced Science.",
+        "author": "Rjoande",
+        "version": "1.3.3",
+        "ksp_version_min": "1.12",
+        "ksp_version_max": "1.12",
+        "license": "CC-BY-NC-SA-4.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/230013-1125-kerbal-science-overhaul-refactored-localized-and-ai-assisted-science-content-for-kerbal-space-program/",
+          "repository": "https://github.com/Rjoande/KerbalScienceOverhaul",
+          "bugtracker": "https://github.com/Rjoande/KerbalScienceOverhaul/issues",
+          "metanetkan": "https://raw.githubusercontent.com/Rjoande/KerbalScienceOverhaul/main/ckan/KerbalScienceOverhaul-CrowdSourcedScience.netkan"
+        },
+        "tags": [
+          "config",
+          "science"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it",
+          "zh-cn"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "KerbalScienceOverhaul"
+          }
+        ],
+        "conflicts": [
+          {
+            "name": "CrowdSourcedScience"
+          }
+        ],
+        "install": [
+          {
+            "find": "KSO_CrowdSourcedScience",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/Rjoande/KerbalScienceOverhaul/releases/download/v1.3.3/KerbalScienceOverhaul_v1.3.3.zip",
+        "download_size": 4649711,
+        "download_hash": {
+          "sha1": "0CEE9733CC1CAAFA9FEF01FED8E8821A3EC39325",
+          "sha256": "76D0C9696F534767AC70F9803D33F39258C0F84D06D7D3F21FBCA7152351914D"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 3127778,
+        "release_date": "2026-12-26T17:52:59Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalScienceOverhaul-DeepSpaceStories": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "KerbalScienceOverhaul-DeepSpaceStories",
+        "name": "Kerbal Science Overhaul - Deep Space Stories",
+        "abstract": "About 300 extra science results inspired by classic science fiction, for stock, JNSQ and GEP.",
+        "author": "Rjoande",
+        "version": "1.3.3",
+        "ksp_version_min": "1.12",
+        "ksp_version_max": "1.12",
+        "license": "CC-BY-SA-4.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/230013-1125-kerbal-science-overhaul-refactored-localized-and-ai-assisted-science-content-for-kerbal-space-program/",
+          "repository": "https://github.com/Rjoande/KerbalScienceOverhaul",
+          "bugtracker": "https://github.com/Rjoande/KerbalScienceOverhaul/issues",
+          "metanetkan": "https://raw.githubusercontent.com/Rjoande/KerbalScienceOverhaul/main/ckan/KerbalScienceOverhaul-DeepSpaceStories.netkan"
+        },
+        "tags": [
+          "config",
+          "science"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "KerbalScienceOverhaul"
+          }
+        ],
+        "install": [
+          {
+            "find": "KSO_DeepSpaceStories",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/Rjoande/KerbalScienceOverhaul/releases/download/v1.3.3/KerbalScienceOverhaul_v1.3.3.zip",
+        "download_size": 4649711,
+        "download_hash": {
+          "sha1": "0CEE9733CC1CAAFA9FEF01FED8E8821A3EC39325",
+          "sha256": "76D0C9696F534767AC70F9803D33F39258C0F84D06D7D3F21FBCA7152351914D"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 269641,
+        "release_date": "2026-12-26T17:52:59Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalScienceOverhaul-GEP": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "KerbalScienceOverhaul-GEP",
+        "name": "Kerbal Science Overhaul - GEP results",
+        "abstract": "AI-assisted science results for Grannus Expansion Pack bodies and biomes, covering stock and mod experiments.",
+        "author": "Rjoande",
+        "version": "1.3.3",
+        "ksp_version_min": "1.12",
+        "ksp_version_max": "1.12",
+        "license": "CC-BY-SA-4.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/230013-1125-kerbal-science-overhaul-refactored-localized-and-ai-assisted-science-content-for-kerbal-space-program/",
+          "repository": "https://github.com/Rjoande/KerbalScienceOverhaul",
+          "bugtracker": "https://github.com/Rjoande/KerbalScienceOverhaul/issues",
+          "metanetkan": "https://raw.githubusercontent.com/Rjoande/KerbalScienceOverhaul/main/ckan/KerbalScienceOverhaul-GEP.netkan"
+        },
+        "tags": [
+          "config",
+          "science"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "KerbalScienceOverhaul"
+          }
+        ],
+        "install": [
+          {
+            "find": "KSO_GEP",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/Rjoande/KerbalScienceOverhaul/releases/download/v1.3.3/KerbalScienceOverhaul_v1.3.3.zip",
+        "download_size": 4649711,
+        "download_hash": {
+          "sha1": "0CEE9733CC1CAAFA9FEF01FED8E8821A3EC39325",
+          "sha256": "76D0C9696F534767AC70F9803D33F39258C0F84D06D7D3F21FBCA7152351914D"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 3846282,
+        "release_date": "2026-12-26T17:52:59Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalScienceOverhaul-JNSQ": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "KerbalScienceOverhaul-JNSQ",
+        "name": "Kerbal Science Overhaul - JNSQ results",
+        "abstract": "AI-assisted science results for JNSQ bodies and biomes, also covering stock and mod experiments, plus generic results for stock planets.",
+        "author": "Rjoande",
+        "version": "1.3.3",
+        "ksp_version_min": "1.12",
+        "ksp_version_max": "1.12",
+        "license": "CC-BY-NC-SA-4.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/230013-1125-kerbal-science-overhaul-refactored-localized-and-ai-assisted-science-content-for-kerbal-space-program/",
+          "repository": "https://github.com/Rjoande/KerbalScienceOverhaul",
+          "bugtracker": "https://github.com/Rjoande/KerbalScienceOverhaul/issues",
+          "metanetkan": "https://raw.githubusercontent.com/Rjoande/KerbalScienceOverhaul/main/ckan/KerbalScienceOverhaul-JNSQ.netkan"
+        },
+        "tags": [
+          "config",
+          "science"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "KerbalScienceOverhaul"
+          },
+          {
+            "name": "JNSQ"
+          }
+        ],
+        "install": [
+          {
+            "find": "KSO_JNSQ",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/Rjoande/KerbalScienceOverhaul/releases/download/v1.3.3/KerbalScienceOverhaul_v1.3.3.zip",
+        "download_size": 4649711,
+        "download_hash": {
+          "sha1": "0CEE9733CC1CAAFA9FEF01FED8E8821A3EC39325",
+          "sha256": "76D0C9696F534767AC70F9803D33F39258C0F84D06D7D3F21FBCA7152351914D"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 9634633,
+        "release_date": "2026-12-26T17:52:59Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalScienceOverhaul": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "KerbalScienceOverhaul",
+        "name": "Kerbal Science Overhaul",
+        "abstract": "ScienceRefactor: localizes, standardizes and merges science results from stock KSP and popular part mods, so that science result packs can coexist.",
+        "author": "Rjoande",
+        "version": "1.3.3",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "CC-BY-NC-SA-4.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/230013-1125-kerbal-science-overhaul-refactored-localized-and-ai-assisted-science-content-for-kerbal-space-program/",
+          "repository": "https://github.com/Rjoande/KerbalScienceOverhaul",
+          "bugtracker": "https://github.com/Rjoande/KerbalScienceOverhaul/issues",
+          "metanetkan": "https://raw.githubusercontent.com/Rjoande/KerbalScienceOverhaul/main/ckan/KerbalScienceOverhaul.netkan",
+          "remote-avc": "https://raw.githubusercontent.com/Rjoande/KerbalScienceOverhaul/main/GameData/001_KSO_ScienceRefactor/KerbalScienceOverhaul.version"
+        },
+        "tags": [
+          "config",
+          "plugin",
+          "science"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it",
+          "zh-cn"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Harmony2"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "KerbalScienceOverhaul-CrowdSourcedScience"
+          },
+          {
+            "name": "KerbalScienceOverhaul-JNSQ"
+          },
+          {
+            "name": "KerbalScienceOverhaul-GEP"
+          },
+          {
+            "name": "KerbalScienceOverhaul-DeepSpaceStories"
+          }
+        ],
+        "install": [
+          {
+            "find": "001_KSO_ScienceRefactor",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://github.com/Rjoande/KerbalScienceOverhaul/releases/download/v1.3.3/KerbalScienceOverhaul_v1.3.3.zip",
+        "download_size": 4649711,
+        "download_hash": {
+          "sha1": "0CEE9733CC1CAAFA9FEF01FED8E8821A3EC39325",
+          "sha256": "76D0C9696F534767AC70F9803D33F39258C0F84D06D7D3F21FBCA7152351914D"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 1962836,
+        "release_date": "2026-12-26T17:52:59Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbalizedExpandedSuits": [
+      {
+        "spec_version": "v1.4",
+        "identifier": "KerbalizedExpandedSuits",
+        "name": "Kerbalized Expanded Suits.",
+        "abstract": "A pack of Kerbalized real-world spacesuits for Kerbalized Expanded",
+        "author": "Deimos22",
+        "version": "2.0",
+        "ksp_version": "1.12.5",
+        "license": "CC-BY",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/230492-112x-kerbalized-expanded-flags-agencies-space-patches-and-space-suitsunofficial-continuation/#comment-4513444",
+          "spacedock": "https://spacedock.info/mod/4243/Kerbalized%20Expanded%20Suits.",
+          "x_screenshot": "https://spacedock.info/content/Deimos22_183076/Kerbalized_Expanded_Suits/Kerbalized_Expanded_Suits-1777856757.png"
+        },
+        "tags": [
+          "config",
+          "suits",
+          "crewed",
+          "graphics"
+        ],
+        "depends": [
+          {
+            "name": "MakingHistory-DLC"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "Benjee10Suits"
+          }
+        ],
+        "install": [
+          {
+            "find": "KerbalizedSuits_2",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4243/Kerbalized%20Expanded%20Suits./download/2.0",
+        "download_size": 42760017,
+        "download_hash": {
+          "sha1": "C280DC90BF191E2123E65169922E0175D2B67BDD",
+          "sha256": "375F3BA58B1C8490EC1F88F8782FB5F76271E7B01A2334F72C2D60C07416A765"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 81576729,
+        "release_date": "2026-12-26T04:51:20.097517Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "Kerbcast": [
+      {
+        "spec_version": "v1.36",
+        "identifier": "Kerbcast",
+        "name": "kerbcast",
+        "abstract": "A from-scratch successor to OCISLY for streaming KSP camera feeds.  Uses hardware H.264 for Linux and streams over WebRTC. Uses Hullcam VDS filters and camera capabilities. Features a TypeScript SDK for embedding streams wherever you like.",
+        "author": "jonpepler",
+        "version": "1.14.0-rc.7",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.5",
+        "license": "GPL-3.0",
+        "release_status": "testing",
+        "resources": {
+          "repository": "https://github.com/ksp-gonogo/kerbcast",
+          "bugtracker": "https://github.com/ksp-gonogo/kerbcast/issues",
+          "remote-avc": "https://raw.githubusercontent.com/ksp-gonogo/kerbcast/main/GameData/Kerbcast/Kerbcast.version"
+        },
+        "tags": [
+          "config",
+          "plugin",
+          "app"
+        ],
+        "depends": [
+          {
+            "name": "HullcamVDSContinued"
+          },
+          {
+            "name": "Harmony2"
+          }
+        ],
+        "download": "https://github.com/ksp-gonogo/kerbcast/releases/download/v1.14.0-rc.7/kerbcast-v1.14.0-rc.7.zip",
+        "download_size": 69198687,
+        "download_hash": {
+          "sha256": "10B45C922154136B4855407DDD57EECDC9EBCF55D3051134D58DD5DBEAAC8C09"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 185078572,
+        "release_date": "2026-12-25T19:41:07Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "KerbcastKos": [
+      {
+        "spec_version": "v1.36",
+        "identifier": "KerbcastKos",
+        "name": "kerbcast",
+        "abstract": "A from-scratch successor to OCISLY for streaming KSP camera feeds.  Uses hardware H.264 for Linux and streams over WebRTC. Uses Hullcam VDS filters and camera capabilities. Features a TypeScript SDK for embedding streams wherever you like.",
+        "author": "jpeps",
+        "version": "1.14.0-rc.7",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.5",
+        "license": "CC-BY-NC-SA-4.0",
+        "release_status": "testing",
+        "resources": {
+          "repository": "https://github.com/ksp-gonogo/kerbcast",
+          "bugtracker": "https://github.com/ksp-gonogo/kerbcast/issues",
+          "remote-avc": "https://raw.githubusercontent.com/ksp-gonogo/kerbcast/main/GameData/KerbcastKos/KerbcastKos.version"
+        },
+        "tags": [
+          "plugin",
+          "control"
+        ],
+        "depends": [
+          {
+            "name": "Kerbcast",
+            "min_version": "1.6.0"
+          },
+          {
+            "name": "kOS",
+            "min_version": "1:1.6.0"
+          }
+        ],
+        "download": "https://github.com/ksp-gonogo/kerbcast/releases/download/v1.14.0-rc.7/KerbcastKos-v1.14.0-rc.7.zip",
+        "download_size": 24344,
+        "download_hash": {
+          "sha256": "AD62850763579C83010B27B77885612A717B3481C079EFB57C8696BA4B0C0E12"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 59119,
+        "release_date": "2026-12-25T19:40:50Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "Losket": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "Losket",
+        "name": "Losket",
+        "abstract": "Persistent re-entry scorching and dust that accumulate over a craft's lifetime.",
+        "author": "Wylgrif",
+        "version": "1.2.4",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4515/Losket",
+          "repository": "https://github.com/Wylgrif/Losket",
+          "bugtracker": "https://github.com/Wylgrif/Losket/issues",
+          "x_screenshot": "https://spacedock.info/content/Wylgrif_190571/Losket/Losket-1798101796.png"
+        },
+        "tags": [
+          "plugin",
+          "graphics"
+        ],
+        "localizations": [
+          "en-us",
+          "fr-fr",
+          "ru",
+          "zh-cn"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "download": [
+          "https://github.com/Wylgrif/Losket/releases/download/v1.2.4/Losket1.2.4.zip",
+          "https://spacedock.info/mod/4515/Losket/download/1.2.4"
+        ],
+        "download_size": 258600,
+        "download_hash": {
+          "sha1": "93198F5CB4057F564A3A4F6FDF31029DB88FDDA3",
+          "sha256": "6C160EB666640F17C9EB2B58DDC4DEE0E9AFE7E3786DF436A08AF2164A23DCDD"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 449651,
+        "release_date": "2026-12-25T20:20:44.836852Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "LunaMultiplayer": [
+      {
+        "spec_version": "v1.36",
+        "identifier": "LunaMultiplayer",
+        "name": "Luna Multiplayer Client",
+        "abstract": "Multiplayer mod for Kerbal Space Program (KSP)",
+        "author": "gavazquez",
+        "version": "0.30.0-Draft",
+        "ksp_version": "1.12",
+        "license": "MIT",
+        "release_status": "testing",
+        "resources": {
+          "homepage": "http://www.lunamultiplayer.com",
+          "repository": "https://github.com/LunaMultiplayer/LunaMultiplayer",
+          "bugtracker": "https://github.com/LunaMultiplayer/LunaMultiplayer/issues",
+          "manual": "https://github.com/LunaMultiplayer/LunaMultiplayer/wiki",
+          "remote-avc": "https://github.com/LunaMultiplayer/LunaMultiplayer/raw/master/LunaMultiplayer.version"
+        },
+        "tags": [
+          "plugin"
+        ],
+        "depends": [
+          {
+            "name": "Harmony2"
+          }
+        ],
+        "install": [
+          {
+            "find": "LunaMultiplayer",
+            "install_to": "GameData",
+            "filter": "0Harmony.dll"
+          }
+        ],
+        "download": "https://github.com/LunaMultiplayer/LunaMultiplayer/releases/download/0.30.0-Draft/LunaMultiplayer-Client-Release.zip",
+        "download_size": 1133320,
+        "download_hash": {
+          "sha256": "9D884B642005906A1680E26E51DCB235F129C07304FCA1F0A84D9F1E49949300"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 1662024,
+        "release_date": "2026-12-26T16:41:23Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "MGAPC": [
+      {
+        "spec_version": "v1.30",
+        "identifier": "MGAPC",
+        "name": "MGA_PC",
+        "abstract": "Multi-gravity-assist trajectory planner and closed-loop node builder (Stock, OPM, JNSQ & RSS).",
+        "author": "Morthur007",
+        "version": "0.9.2.2-beta",
+        "ksp_version_min": "1.12.5",
+        "ksp_version_max": "1.13.0",
+        "license": "MPL-2.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/232384-1125-retooled-1130-mga_pc-v090-beta-in-game-multi-gravity-assist-planner-stock-opm/",
+          "spacedock": "https://spacedock.info/mod/5002/MGA_PC",
+          "repository": "https://github.com/morthur007/MGA_PC",
+          "bugtracker": "https://github.com/morthur007/MGA_PC/issues",
+          "remote-avc": "https://raw.githubusercontent.com/morthur007/MGA_PC/main/release/MGA_PC.version",
+          "x_screenshot": "https://spacedock.info/content/Morthur007_44102/MGA_PC/MGA_PC-1797804689.png"
+        },
+        "tags": [
+          "plugin",
+          "information"
+        ],
+        "install": [
+          {
+            "find": "MGA_PC",
+            "install_to": "GameData"
+          }
+        ],
+        "download": "https://spacedock.info/mod/5002/MGA_PC/download/0.9.2.2-beta",
+        "download_size": 278595,
+        "download_hash": {
+          "sha1": "E0AA5F0CBC321BCEF5CE55EC21CB5F372C3AB01C",
+          "sha256": "33F39486D50BAD8EA2267D17787BC07A19898510C8117DCB9106822DC2432453"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 672367,
+        "release_date": "2026-12-26T02:10:28.562224Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "MarsScienceLab": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "MarsScienceLab",
+        "name": "Mars Science Lab",
+        "abstract": "Curiosity, Perseverance, Ingenuity, and their sky cranes for KSP",
+        "author": "Polsct",
+        "version": "1.1.2",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.13.99",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4849/Mars%20Science%20Lab",
+          "repository": "https://github.com/Polsct/MarsScienceLab",
+          "bugtracker": "https://github.com/Polsct/MarsScienceLab/issues",
+          "remote-avc": "https://raw.githubusercontent.com/Polsct/MarsScienceLab/main/GameData/MarsScienceLab/MarsScienceLab.version",
+          "x_screenshot": "https://spacedock.info/content/Polsct_195263/Mars_Science_Lab/Mars_Science_Lab-1795004001.png"
+        },
+        "tags": [
+          "career",
+          "graphics",
+          "parts",
+          "plugin"
+        ],
+        "localizations": [
+          "en-us",
+          "zh-cn"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "TexturesUnlimited"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "ContractConfigurator"
+          },
+          {
+            "name": "Waterfall"
+          },
+          {
+            "name": "RealChute"
+          },
+          {
+            "name": "FerramAerospaceResearchContinued"
+          }
+        ],
+        "install": [
+          {
+            "find": "MarsScienceLab",
+            "install_to": "GameData",
+            "filter_regexp": "\\.craft$"
+          },
+          {
+            "file": "Ships/VAB/MSL_Guided_Entry_Stock.craft",
+            "install_to": "Ships/VAB"
+          },
+          {
+            "file": "Ships/VAB/MSL_Curiosity_2012_Stock.craft",
+            "install_to": "Ships/VAB"
+          },
+          {
+            "file": "Ships/VAB/MSL_Guided_Entry.craft",
+            "install_to": "Ships/VAB"
+          },
+          {
+            "file": "Ships/VAB/MSL_Curiosity_2012.craft",
+            "install_to": "Ships/VAB"
+          }
+        ],
+        "download": [
+          "https://github.com/Polsct/MarsScienceLab/releases/download/v1.1.2/MarsScienceLab-1.1.2.zip",
+          "https://spacedock.info/mod/4849/Mars%20Science%20Lab/download/1.1.2"
+        ],
+        "download_size": 28699647,
+        "download_hash": {
+          "sha1": "E63F8A835B8671F8C6F325BBDA822076B8DFFAF9",
+          "sha256": "C73A7C779E0D29F6D631EF13D0CD9B0D22C81B319D4A1269EAA10D21850FC97E"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 101523534,
+        "release_date": "2026-12-26T05:31:29.92487Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "RescueSmoke": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "RescueSmoke",
+        "name": "Rescue Smoke",
+        "abstract": "Orange distress smoke for EVA Kerbals — a true volumetric plume that follows the Kerbal and bends with real weather wind.",
+        "author": "ThreeMACH",
+        "version": "5.0.0",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/232406-112x-rescue-smoke-v500-rescue-smoke-strobe-lights/",
+          "spacedock": "https://spacedock.info/mod/4789/Rescue%20Smoke",
+          "repository": "https://github.com/ThreeMACH/RescueSmoke",
+          "bugtracker": "https://github.com/ThreeMACH/RescueSmoke/issues",
+          "x_screenshot": "https://spacedock.info/content/ThreeMACH_194661/Rescue_Smoke/Rescue_Smoke-1798098950.png"
+        },
+        "tags": [
+          "config",
+          "plugin",
+          "graphics"
+        ],
+        "localizations": [
+          "en-us",
+          "zh-cn"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "FerramAerospaceResearchContinued"
+          }
+        ],
+        "download": [
+          "https://github.com/ThreeMACH/RescueSmoke/releases/download/v5.0.0/RescueSmoke-v5.0.0.zip",
+          "https://spacedock.info/mod/4789/Rescue%20Smoke/download/5.0.0"
+        ],
+        "download_size": 1069173,
+        "download_hash": {
+          "sha1": "5A27823E505A46F17F16573D1600CC0DD49D8451",
+          "sha256": "13FCC4E35144444956B4F5A2E1250FB20931913620C5145A8C100F2AA84BF5A7"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 1199949,
+        "release_date": "2026-12-24T00:35:12.960404Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "StarStrider": [
+      {
+        "spec_version": "v1.34",
+        "identifier": "StarStrider",
+        "name": "Star Strider | Stock-alike Crew Spacecraft",
+        "abstract": "This mod adds multiple parts to make the Star Strider spacecraft, with many part switches to allow for kitbashing too. This mod is heavily inspired by a concept by Maciej Rebisz.",
+        "author": "BobKermanIndustries",
+        "version": "v0.9.3",
+        "ksp_version": "1.12.5",
+        "license": "CC-BY-NC-SA",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/231640-112x-star-strider-new-stock-alike-crew-spacecraft-v090/",
+          "spacedock": "https://spacedock.info/mod/4510/Star%20Strider%20|%20Stock-alike%20Crew%20Spacecraft",
+          "repository": "https://github.com/BobKermanIndustries/Star-Strider",
+          "bugtracker": "https://github.com/BobKermanIndustries/Star-Strider/issues",
+          "x_screenshot": "https://spacedock.info/content/BobKermanIndustries_84174/Star_Strider/Star_Strider-1787525523.jpg"
+        },
+        "tags": [
+          "crewed",
+          "first-person",
+          "graphics",
+          "parts"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "B9PartSwitch"
+          },
+          {
+            "name": "Waterfall"
+          },
+          {
+            "name": "AnimatedDecouplers"
+          },
+          {
+            "name": "Benjee10-SharedAssets"
+          },
+          {
+            "name": "CommunityResourcePack"
+          },
+          {
+            "name": "DeployableEngines"
+          },
+          {
+            "name": "SimpleAdjustableFairings"
+          },
+          {
+            "name": "SmokeScreen"
+          },
+          {
+            "name": "StagedAnimation"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "RasterPropMonitor-Core"
+          },
+          {
+            "name": "FreeIva"
+          },
+          {
+            "name": "ASETProps"
+          },
+          {
+            "name": "Reviva"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "Shaddy"
+          }
+        ],
+        "install": [
+          {
+            "find": "GameData/StarStrider",
+            "install_to": "GameData"
+          }
+        ],
+        "download": [
+          "https://github.com/BobKermanIndustries/Star-Strider/releases/download/v0.9.3/StarStriderRelease.zip",
+          "https://spacedock.info/mod/4510/Star%20Strider%20%7C%20Stock-alike%20Crew%20Spacecraft/download/v0.9.3"
+        ],
+        "download_size": 28314986,
+        "download_hash": {
+          "sha1": "E9195863527624133F81B0F70284BE3D648682E4",
+          "sha256": "44F64348008033CD91949A30735727518A5040E93011CECE1ED4EC2A3D63520A"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 134202510,
+        "release_date": "2026-12-25T23:34:08.644023Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "TantaresIVAExpansion": [
+      {
+        "spec_version": "v1.8",
+        "identifier": "TantaresIVAExpansion",
+        "name": "Tantares IVA Expansion",
+        "abstract": "Realistic IVAs for the Tantares Soyuz, Soyuz LOK, Progress and some Mir/ISS modules",
+        "author": "Rjoande",
+        "version": "v1.0.2",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": [
+          "MIT",
+          "CC-BY-NC-SA-3.0"
+        ],
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/228073-*",
+          "repository": "https://github.com/Rjoande/TantaresIVAExpansion",
+          "bugtracker": "https://github.com/Rjoande/TantaresIVAExpansion/issues",
+          "remote-avc": "https://raw.githubusercontent.com/Rjoande/TantaresIVAExpansion/main/GameData/TantaresIVAExpansion/TantaresIVAExpansion.version"
+        },
+        "tags": [
+          "config",
+          "crewed",
+          "first-person"
+        ],
+        "localizations": [
+          "en-us",
+          "it-it"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "NewTantares"
+          },
+          {
+            "name": "ASETProps"
+          },
+          {
+            "name": "AvionicsSystems"
+          },
+          {
+            "name": "FreeIva"
+          },
+          {
+            "name": "Reviva"
+          },
+          {
+            "name": "B9PartSwitch"
+          }
+        ],
+        "suggests": [
+          {
+            "name": "MechJeb2"
+          },
+          {
+            "name": "HabTech2"
+          },
+          {
+            "name": "StationPartsExpansionRedux-IVAs"
+          },
+          {
+            "name": "HullcamVDSContinued"
+          }
+        ],
+        "download": "https://github.com/Rjoande/TantaresIVAExpansion/releases/download/v1.0.2/TantaresIVAExpansion_v1.0.2.zip",
+        "download_size": 259102,
+        "download_hash": {
+          "sha1": "11CEDEB21100A8C2AE13553D893FE4239517CD15",
+          "sha256": "20B061F85FF51B1B68B1F1215A304B9E1BE40DBEF93ECEE9F536039B973B9D66"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 862626,
+        "release_date": "2026-12-26T19:11:54Z",
+        "x_generated_by": "netkan"
+      }
+    ]
+  },
+  "delete": []
+}
