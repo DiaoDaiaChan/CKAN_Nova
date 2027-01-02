@@ -1,0 +1,154 @@
+{
+  "from_commit": "8af873febd8c9a01aa6530adfeec0293b9a07e6b",
+  "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+  "generated_at": "2027-01-02T08:04:06.479246+00:00",
+  "total_upsert": 3,
+  "total_deleted": 0,
+  "upsert": {
+    "Ardivie": [
+      {
+        "spec_version": 1,
+        "identifier": "Ardivie",
+        "name": "Ardivie",
+        "abstract": "A long, cigar-shaped interstellar object visiting a star near you!",
+        "author": "RubriciAcel",
+        "version": "1.1.0",
+        "ksp_version": "1.12.5",
+        "license": "MIT",
+        "resources": {
+          "spacedock": "https://spacedock.info/mod/4900/Ardivie",
+          "x_screenshot": "https://spacedock.info/content/RubriciAcel_190857/Ardivie/Ardivie-1795794806.png"
+        },
+        "tags": [
+          "config",
+          "planet-pack"
+        ],
+        "localizations": [
+          "en-us"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Kopernicus"
+          },
+          {
+            "name": "VertexMitchellNetravaliHeightMap"
+          },
+          {
+            "name": "VertexHeightOblateAdvanced"
+          }
+        ],
+        "download": "https://spacedock.info/mod/4900/Ardivie/download/1.1.0",
+        "download_size": 24259577,
+        "download_hash": {
+          "sha1": "9D2CF1A001E83F378FDAD3E8B7DA02812DE81BB1",
+          "sha256": "F2234F992AD4CCF50EF2F083783EBDC53A73896900767CCD7E64AE536508CD8B"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 55998748,
+        "release_date": "2026-12-14T13:31:40.345714Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "NuclearPlanetPack": [
+      {
+        "spec_version": 1,
+        "identifier": "NuclearPlanetPack",
+        "name": "NuclearPlanetPack",
+        "abstract": "Custom solar system expansion for Kerbal Space Program",
+        "author": "Nuclear28",
+        "version": "1.1.1",
+        "ksp_version_min": "1.12.0",
+        "ksp_version_max": "1.12.99",
+        "license": "MIT",
+        "resources": {
+          "homepage": "https://spacedock.info/mod/4971/NuclearPlanetPack",
+          "repository": "https://github.com/Nuclear28/NuclearPlanetPack",
+          "bugtracker": "https://github.com/Nuclear28/NuclearPlanetPack/issues"
+        },
+        "tags": [
+          "config",
+          "planet-pack"
+        ],
+        "localizations": [
+          "en-us",
+          "ru"
+        ],
+        "depends": [
+          {
+            "name": "ModuleManager"
+          },
+          {
+            "name": "Kopernicus"
+          }
+        ],
+        "recommends": [
+          {
+            "name": "ParallaxContinued"
+          },
+          {
+            "name": "Scatterer"
+          },
+          {
+            "name": "EnvironmentalVisualEnhancements"
+          },
+          {
+            "name": "PlanetShine"
+          },
+          {
+            "name": "DistantObject"
+          }
+        ],
+        "download": "https://github.com/Nuclear28/NuclearPlanetPack/releases/download/1.1.1/NuclearPlanetPack_1.1.1.zip",
+        "download_size": 217240608,
+        "download_hash": {
+          "sha1": "FE5D79223D31E69B84B7239D3065BB88F1330A49",
+          "sha256": "0E6E9C14A064E28F54330D544B4F23242306215ADA1026A4B4749B58DCFF02BC"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 258837344,
+        "release_date": "2026-12-15T14:10:56Z",
+        "x_generated_by": "netkan"
+      }
+    ],
+    "VolumetricSmoke": [
+      {
+        "spec_version": 1,
+        "identifier": "VolumetricSmoke",
+        "name": "Volumetric Smoke",
+        "abstract": "Volumetric Smoke trails and vapor venting effects for rockets!",
+        "author": "11ggDev",
+        "version": "0.2.2",
+        "ksp_version": "1.12.5",
+        "license": "GPL-3.0",
+        "resources": {
+          "homepage": "https://forum.kerbalspaceprogram.com/topic/232357-volumetric-smoke-bug-report-and-suggestions/#comment-4552593",
+          "spacedock": "https://spacedock.info/mod/4777/Volumetric%20Smoke",
+          "repository": "https://github.com/11ggDev/Volumetric-Smoke.",
+          "bugtracker": "https://github.com/11ggDev/Volumetric-Smoke./issues",
+          "x_screenshot": "https://spacedock.info/content/11ggDev_194169/Volumetric_Smoke/Volumetric_Smoke-1797214663.png"
+        },
+        "tags": [
+          "config",
+          "plugin",
+          "graphics"
+        ],
+        "download": "https://spacedock.info/mod/4777/Volumetric%20Smoke/download/0.2.2",
+        "download_size": 136826,
+        "download_hash": {
+          "sha1": "EA7D38B3175B51CB62B53FE2DF24672993763728",
+          "sha256": "EE8F2535537CE4BF7FD09F770D1EC2CF90E580CA521DC7859D33E86D9E5D8D06"
+        },
+        "download_content_type": "application/zip",
+        "install_size": 180129,
+        "release_date": "2027-01-02T02:24:54.438163Z",
+        "x_via": "Automated SpaceDock CKAN submission",
+        "x_generated_by": "netkan"
+      }
+    ]
+  },
+  "delete": []
+}

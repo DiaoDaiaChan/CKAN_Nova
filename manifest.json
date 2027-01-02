@@ -1,0 +1,161 @@
+{
+  "service": "ckan-nova-meta-incremental",
+  "head_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+  "head_short": "94d0eeb4",
+  "head_subject": "NetKAN added mod - VolumetricSmoke-0.2.2",
+  "updated_at": "2027-01-02T08:04:06.437205+00:00",
+  "recent_patches": [
+    {
+      "from_commit": "67b34f12675efbea57fde121473feaa4b9fcaabe",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/67b34f12_94d0eeb4.json",
+      "size_kb": 1.7197265625,
+      "total_upsert": 1,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "d2386e2af51bbd032eb0b6f39f8799965d9a2702",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/d2386e2a_94d0eeb4.json",
+      "size_kb": 1.7197265625,
+      "total_upsert": 1,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "a49c5a7b027778d497d5ae038de0a6cb23196fad",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/a49c5a7b_94d0eeb4.json",
+      "size_kb": 3.1953125,
+      "total_upsert": 2,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "8af873febd8c9a01aa6530adfeec0293b9a07e6b",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/8af873fe_94d0eeb4.json",
+      "size_kb": 4.9755859375,
+      "total_upsert": 3,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "55addc224912566be82531b5032f23d64238578b",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/55addc22_94d0eeb4.json",
+      "size_kb": 7.197265625,
+      "total_upsert": 4,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "29655e4fa537c3cfa678b52a0179d274972ac8bf",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/29655e4f_94d0eeb4.json",
+      "size_kb": 8.765625,
+      "total_upsert": 5,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "ab86c191bd98ce2c95e87b7250d7d2dd2268b585",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/ab86c191_94d0eeb4.json",
+      "size_kb": 10.2978515625,
+      "total_upsert": 6,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "cd75aec6a282afea5ab1ede4642800038fa14359",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/cd75aec6_94d0eeb4.json",
+      "size_kb": 12.17578125,
+      "total_upsert": 7,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "7054e87697ba58185803a52f803055ac25bd7751",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/7054e876_94d0eeb4.json",
+      "size_kb": 13.7548828125,
+      "total_upsert": 8,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "aaec03d2ea7fbc3178d3f1296a53f85be1edab1b",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/aaec03d2_94d0eeb4.json",
+      "size_kb": 16.4326171875,
+      "total_upsert": 9,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "5c866d4d70af4524c0bebcbec0177eff124a8deb",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/5c866d4d_94d0eeb4.json",
+      "size_kb": 17.8271484375,
+      "total_upsert": 10,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "5b8ebb0abc47afbfe2479750ead349659c28d915",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/5b8ebb0a_94d0eeb4.json",
+      "size_kb": 20.8046875,
+      "total_upsert": 11,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "0602c2ce357ecccdf7d7e89c2af666d97ed9ac75",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/0602c2ce_94d0eeb4.json",
+      "size_kb": 22.4443359375,
+      "total_upsert": 12,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "22b4c5c1bcc8b19f3db0cc558400ae169d52f9e4",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/22b4c5c1_94d0eeb4.json",
+      "size_kb": 24.4384765625,
+      "total_upsert": 13,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "c11807b07f8e82fb3efe6b3296cd542bafbf2ca4",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/c11807b0_94d0eeb4.json",
+      "size_kb": 26.517578125,
+      "total_upsert": 14,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "099f3db93ee34ffc59b867330bb233dff05f76a5",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/099f3db9_94d0eeb4.json",
+      "size_kb": 28.1728515625,
+      "total_upsert": 15,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "b39ba411f567fbc56d989686b1d858120d873614",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/b39ba411_94d0eeb4.json",
+      "size_kb": 30.15234375,
+      "total_upsert": 16,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "310f72ba6f7a2524078d1df34649618082e2bd41",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/310f72ba_94d0eeb4.json",
+      "size_kb": 32.2978515625,
+      "total_upsert": 17,
+      "total_deleted": 0
+    },
+    {
+      "from_commit": "d2defffdb05269a8d69fcdc2146a5ca0a1fb3f7c",
+      "to_commit": "94d0eeb4ed86817a2ee93d1536a75d3b3be9fdcd",
+      "path": "patches/d2defffd_94d0eeb4.json",
+      "size_kb": 32.2978515625,
+      "total_upsert": 17,
+      "total_deleted": 0
+    }
+  ]
+}
